@@ -189,6 +189,16 @@
   "file": "m4mansoor__seo-agent.jpg",
   "still": "m4mansoor__seo-agent.jpg"
  },
+ "meka-im/google-trends-for-agent": {
+  "repo": "meka-im/google-trends-for-agent",
+  "url": "https://raw.githubusercontent.com/meka-im/google-trends-for-agent/HEAD/docs/assets/store-button-en.png",
+  "alt": "Open in Apify Store",
+  "score": -0.5,
+  "type": "image/png",
+  "bytes": 9065,
+  "file": "meka-im__google-trends-for-agent.jpg",
+  "still": "meka-im__google-trends-for-agent.jpg"
+ },
  "micaelgomestavares/aeo-geo-bestpractices": {
   "repo": "micaelgomestavares/aeo-geo-bestpractices",
   "url": "https://raw.githubusercontent.com/micaelgomestavares/aeo-geo-bestpractices/HEAD/assets/banner.png",
