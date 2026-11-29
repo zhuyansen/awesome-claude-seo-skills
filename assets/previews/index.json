@@ -39,6 +39,16 @@
   "file": "Anas660__claude-seo-desk.jpg",
   "still": "Anas660__claude-seo-desk.jpg"
  },
+ "BeatAPI/BeatCMO": {
+  "repo": "BeatAPI/BeatCMO",
+  "url": "https://raw.githubusercontent.com/BeatAPI/BeatCMO/HEAD/assets/beatcmo-social-preview.png",
+  "alt": "BeatCMO — Evidence-First, Multimodal AI CMO for Coding Agents",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 373140,
+  "file": "BeatAPI__BeatCMO.jpg",
+  "still": "BeatAPI__BeatCMO.jpg"
+ },
  "Canonry/agent-readiness": {
   "repo": "Canonry/agent-readiness",
   "url": "https://raw.githubusercontent.com/Canonry/canonry/main/docs/images/readme/site-health.png",
@@ -48,16 +58,6 @@
   "bytes": 217415,
   "file": "Canonry__agent-readiness.jpg",
   "still": "Canonry__agent-readiness.jpg"
- },
- "Fangx-AI/geo-doctor": {
-  "repo": "Fangx-AI/geo-doctor",
-  "url": "https://raw.githubusercontent.com/Fangx-AI/geo-doctor/HEAD/assets/geo-doctor-demo.gif",
-  "alt": "演示：在 AI 助手里说「帮我做 GEO」，GEO 医生先体检官网（60 分，AI 爬虫读不到正文），再给出 10 道采样题；贴回 20 条豆包回答后，列出竞品",
-  "score": 4.75,
-  "type": "image/gif",
-  "bytes": 411136,
-  "file": "Fangx-AI__geo-doctor.gif",
-  "still": "Fangx-AI__geo-doctor.jpg"
  },
  "GroMarketing/keyword-planner-mcp": {
   "repo": "GroMarketing/keyword-planner-mcp",
