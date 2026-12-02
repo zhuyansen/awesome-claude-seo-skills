@@ -29,6 +29,16 @@
   "file": "AgriciDaniel__jev-seo.jpg",
   "still": "AgriciDaniel__jev-seo.jpg"
  },
+ "AlexjComeau/marmalade": {
+  "repo": "AlexjComeau/marmalade",
+  "url": "https://raw.githubusercontent.com/AlexjComeau/marmalade/HEAD/docs/demo.gif",
+  "alt": "One command builds a sample project, then the report opens: scores, a trend line",
+  "score": 2.15,
+  "type": "image/gif",
+  "bytes": 2749335,
+  "file": "AlexjComeau__marmalade.gif",
+  "still": "AlexjComeau__marmalade.jpg"
+ },
  "Anas660/claude-seo-desk": {
   "repo": "Anas660/claude-seo-desk",
   "url": "https://raw.githubusercontent.com/Anas660/claude-seo-desk/main/docs/assets/hero.png",
@@ -88,6 +98,16 @@
   "bytes": 21594,
   "file": "NicoSKOOL__ai-ranking-scroll-seo.jpg",
   "still": "NicoSKOOL__ai-ranking-scroll-seo.jpg"
+ },
+ "NicoSKOOL/rea-seo": {
+  "repo": "NicoSKOOL/rea-seo",
+  "url": "https://raw.githubusercontent.com/NicoSKOOL/rea-seo/HEAD/docs/report.jpg",
+  "alt": "The report",
+  "score": -2.5,
+  "type": "image/jpeg",
+  "bytes": 260074,
+  "file": "NicoSKOOL__rea-seo.jpg",
+  "still": "NicoSKOOL__rea-seo.jpg"
  },
  "XuHo-IT/Content-Agent-Kit": {
   "repo": "XuHo-IT/Content-Agent-Kit",
