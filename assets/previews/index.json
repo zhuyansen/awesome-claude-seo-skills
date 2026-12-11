@@ -279,6 +279,26 @@
   "file": "shaul1991__search-visibility.jpg",
   "still": "shaul1991__search-visibility.jpg"
  },
+ "soyenriquerocha/claude-seo-ai": {
+  "repo": "soyenriquerocha/claude-seo-ai",
+  "url": "https://raw.githubusercontent.com/soyenriquerocha/claude-seo-ai/main/assets/ai-citations.png",
+  "alt": "The Claude mascot beside a webpage being cited by pixel AI chat bubbles and robo",
+  "score": -0.4,
+  "type": "image/png",
+  "bytes": 681117,
+  "file": "soyenriquerocha__claude-seo-ai.jpg",
+  "still": "soyenriquerocha__claude-seo-ai.jpg"
+ },
+ "thatrebeccarae/claude-marketing": {
+  "repo": "thatrebeccarae/claude-marketing",
+  "url": "https://raw.githubusercontent.com/thatrebeccarae/claude-marketing/HEAD/assets/claude-marketing-hero.png",
+  "alt": "claude-marketing — The marketing experience layer for Claude Code",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 59087,
+  "file": "thatrebeccarae__claude-marketing.jpg",
+  "still": "thatrebeccarae__claude-marketing.jpg"
+ },
  "tipsai/product-seo": {
   "repo": "tipsai/product-seo",
   "url": "https://raw.githubusercontent.com/tipsai/product-seo/HEAD/docs/banner.png",
