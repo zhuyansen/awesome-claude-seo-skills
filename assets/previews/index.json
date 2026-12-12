@@ -139,6 +139,16 @@
   "file": "XuHo-IT__Content-Agent-Kit.jpg",
   "still": "XuHo-IT__Content-Agent-Kit.jpg"
  },
+ "abdelkareemkobo/seo_otter": {
+  "repo": "abdelkareemkobo/seo_otter",
+  "url": "https://raw.githubusercontent.com/abdelkareemkobo/seo_otter/HEAD/docs/assets/hero-banner.png",
+  "alt": "SEO Otter: Free open source SEO tool and local MCP engine for AI agents",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 655261,
+  "file": "abdelkareemkobo__seo_otter.jpg",
+  "still": "abdelkareemkobo__seo_otter.jpg"
+ },
  "avalonreset/legends-dataforseo": {
   "repo": "avalonreset/legends-dataforseo",
   "url": "https://raw.githubusercontent.com/avalonreset/legends-dataforseo/HEAD/assets/banner.webp",
