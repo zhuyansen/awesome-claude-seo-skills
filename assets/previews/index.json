@@ -219,6 +219,16 @@
   "file": "devkindhq__github-seo-skill.jpg",
   "still": "devkindhq__github-seo-skill.jpg"
  },
+ "dgtldept/claude-marketing": {
+  "repo": "dgtldept/claude-marketing",
+  "url": "https://raw.githubusercontent.com/dgtldept/claude-marketing/HEAD/assets/claude-marketing-hero.png",
+  "alt": "dgtl dept claude-marketing: The marketing expertise layer for Claude Code",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 51048,
+  "file": "dgtldept__claude-marketing.jpg",
+  "still": "dgtldept__claude-marketing.jpg"
+ },
  "duckduckdeploy/openseo": {
   "repo": "duckduckdeploy/openseo",
   "url": "https://raw.githubusercontent.com/duckduckdeploy/openseo/HEAD/apps/web/public/screens/serp-checker-table.webp",
@@ -328,16 +338,6 @@
   "bytes": 681117,
   "file": "soyenriquerocha__claude-seo-ai.jpg",
   "still": "soyenriquerocha__claude-seo-ai.jpg"
- },
- "thatrebeccarae/claude-marketing": {
-  "repo": "thatrebeccarae/claude-marketing",
-  "url": "https://raw.githubusercontent.com/thatrebeccarae/claude-marketing/HEAD/assets/claude-marketing-hero.png",
-  "alt": "claude-marketing — The marketing experience layer for Claude Code",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 59087,
-  "file": "thatrebeccarae__claude-marketing.jpg",
-  "still": "thatrebeccarae__claude-marketing.jpg"
  },
  "tipsai/product-seo": {
   "repo": "tipsai/product-seo",
