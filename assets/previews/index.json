@@ -199,6 +199,26 @@
   "file": "cihantopac__searvex.jpg",
   "still": "cihantopac__searvex.jpg"
  },
+ "cooleryu/opengeo": {
+  "repo": "cooleryu/opengeo",
+  "url": "https://raw.githubusercontent.com/cooleryu/opengeo/HEAD/docs/images/question-answer-en.png",
+  "alt": "OpenGEO prompt detail showing the buyer question, real ChatGPT and Google AI ans",
+  "score": -0.3,
+  "type": "image/png",
+  "bytes": 196391,
+  "file": "cooleryu__opengeo.jpg",
+  "still": "cooleryu__opengeo.jpg"
+ },
+ "devkindhq/github-seo-skill": {
+  "repo": "devkindhq/github-seo-skill",
+  "url": "https://raw.githubusercontent.com/devkindhq/github-seo-skill/HEAD/assets/social-preview.png",
+  "alt": "GitHub SEO Skill: get your open-source repo found",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 81162,
+  "file": "devkindhq__github-seo-skill.jpg",
+  "still": "devkindhq__github-seo-skill.jpg"
+ },
  "duckduckdeploy/openseo": {
   "repo": "duckduckdeploy/openseo",
   "url": "https://raw.githubusercontent.com/duckduckdeploy/openseo/HEAD/apps/web/public/screens/serp-checker-table.webp",
