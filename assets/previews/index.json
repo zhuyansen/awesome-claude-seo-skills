@@ -89,6 +89,16 @@
   "file": "GroMarketing__keyword-planner-mcp.jpg",
   "still": "GroMarketing__keyword-planner-mcp.jpg"
  },
+ "LevapVeeskela/lv24-seo-optimizer": {
+  "repo": "LevapVeeskela/lv24-seo-optimizer",
+  "url": "https://raw.githubusercontent.com/LevapVeeskela/lv24-seo-optimizer/main/.github/assets/banner.png",
+  "alt": "LV24 SEO — SEO insights for humans and AI agents",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1658885,
+  "file": "LevapVeeskela__lv24-seo-optimizer.jpg",
+  "still": "LevapVeeskela__lv24-seo-optimizer.jpg"
+ },
  "LuCheremisina/marketing-skills": {
   "repo": "LuCheremisina/marketing-skills",
   "url": "https://raw.githubusercontent.com/LuCheremisina/marketing-skills/HEAD/assets/social-preview.png",
@@ -158,6 +168,16 @@
   "bytes": 655261,
   "file": "abdelkareemkobo__seo_otter.jpg",
   "still": "abdelkareemkobo__seo_otter.jpg"
+ },
+ "adityaarsharma/technical-seo-audit-and-site-monitoring-mcp": {
+  "repo": "adityaarsharma/technical-seo-audit-and-site-monitoring-mcp",
+  "url": "https://i.ytimg.com/vi/1Nn6IZ6MqzY/maxresdefault.jpg",
+  "alt": "Video: how to run an SEO audit inside ChatGPT with Sitewalk",
+  "score": -0.45,
+  "type": "image/jpeg",
+  "bytes": 83648,
+  "file": "adityaarsharma__technical-seo-audit-and-site-monitoring-mcp.jpg",
+  "still": "adityaarsharma__technical-seo-audit-and-site-monitoring-mcp.jpg"
  },
  "avalonreset/legends-dataforseo": {
   "repo": "avalonreset/legends-dataforseo",

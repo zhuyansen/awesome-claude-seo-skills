@@ -7,6 +7,7 @@ authors and stay under the license of the project they come from. To have one re
 | File | Project | License | Original |
 |---|---|---|---|
 | `abdelkareemkobo__seo_otter.jpg` | [abdelkareemkobo/seo_otter](https://github.com/abdelkareemkobo/seo_otter) | Apache-2.0 | [source](https://raw.githubusercontent.com/abdelkareemkobo/seo_otter/HEAD/docs/assets/hero-banner.png) |
+| `adityaarsharma__technical-seo-audit-and-site-monitoring-mcp.jpg` | [adityaarsharma/technical-seo-audit-and-site-monitoring-mcp](https://github.com/adityaarsharma/technical-seo-audit-and-site-monitoring-mcp) | MIT | [source](https://i.ytimg.com/vi/1Nn6IZ6MqzY/maxresdefault.jpg) |
 | `Advance-Labs__aeo-toolkit.jpg` | [Advance-Labs/aeo-toolkit](https://github.com/Advance-Labs/aeo-toolkit) | Apache-2.0 | [source](https://raw.githubusercontent.com/Advance-Labs/aeo-toolkit/HEAD/brand/aeo-toolkit-mark-256.png) |
 | `AgriciDaniel__dataforseo-agent.jpg` | [AgriciDaniel/dataforseo-agent](https://github.com/AgriciDaniel/dataforseo-agent) | MIT | [source](https://raw.githubusercontent.com/AgriciDaniel/dataforseo-agent/HEAD/docs/screenshots/serp.png) |
 | `AgriciDaniel__jev-seo.jpg` | [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | MIT | [source](https://raw.githubusercontent.com/AgriciDaniel/jev-seo/HEAD/docs/assets/preview-jev.jpg) |
@@ -27,6 +28,7 @@ authors and stay under the license of the project they come from. To have one re
 | `GroMarketing__keyword-planner-mcp.jpg` | [GroMarketing/keyword-planner-mcp](https://github.com/GroMarketing/keyword-planner-mcp) | MIT | [source](https://raw.githubusercontent.com/GroMarketing/keyword-planner-mcp/main/.github/social-preview.png) |
 | `jayanti-prajapati__research-first-writer.jpg` | [jayanti-prajapati/research-first-writer](https://github.com/jayanti-prajapati/research-first-writer) | MIT | [source](https://raw.githubusercontent.com/jayanti-prajapati/research-first-writer/HEAD/docs/screenshots/article-ai-citations.png) |
 | `koihq__koi.jpg` | [koihq/koi](https://github.com/koihq/koi) | MIT | [source](https://raw.githubusercontent.com/koihq/koi/HEAD/ui/src/assets/koi-mark.png) |
+| `LevapVeeskela__lv24-seo-optimizer.jpg` | [LevapVeeskela/lv24-seo-optimizer](https://github.com/LevapVeeskela/lv24-seo-optimizer) | Apache-2.0 | [source](https://raw.githubusercontent.com/LevapVeeskela/lv24-seo-optimizer/main/.github/assets/banner.png) |
 | `LuCheremisina__marketing-skills.jpg` | [LuCheremisina/marketing-skills](https://github.com/LuCheremisina/marketing-skills) | MIT | [source](https://raw.githubusercontent.com/LuCheremisina/marketing-skills/HEAD/assets/social-preview.png) |
 | `m4mansoor__seo-agent.jpg` | [m4mansoor/seo-agent](https://github.com/m4mansoor/seo-agent) | MIT | [source](https://raw.githubusercontent.com/m4mansoor/seo-agent/main/docs/assets/img/session.png) |
 | `meka-im__google-trends-for-agent.jpg` | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | MIT | [source](https://raw.githubusercontent.com/meka-im/google-trends-for-agent/HEAD/docs/assets/store-button-en.png) |
