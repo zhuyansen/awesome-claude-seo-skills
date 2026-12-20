@@ -199,6 +199,16 @@
   "file": "avalonreset__legends-geogrid.jpg",
   "still": "avalonreset__legends-geogrid.jpg"
  },
+ "berkantshn/marketingskills-tr": {
+  "repo": "berkantshn/marketingskills-tr",
+  "url": "https://raw.githubusercontent.com/berkantshn/marketingskills-tr/HEAD/docs/gorseller/sosyal-onizleme.png",
+  "alt": "marketingskills-tr: Claude Code için Türkiye'ye uyarlanmış 55 pazarlama becerisi",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 137565,
+  "file": "berkantshn__marketingskills-tr.jpg",
+  "still": "berkantshn__marketingskills-tr.jpg"
+ },
  "cheng-sir-0038/seo-diagnosis-agent": {
   "repo": "cheng-sir-0038/seo-diagnosis-agent",
   "url": "https://raw.githubusercontent.com/cheng-sir-0038/seo-diagnosis-agent/HEAD/docs/screenshots/24-healthcare-seo-handoff.png",
