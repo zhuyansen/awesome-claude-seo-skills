@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "source": "https://agentskillshub.top/best/seo-tools/",
  "kinds": [
   {
@@ -55,7 +55,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-seo",
    "path": null,
-   "stars": 36561,
+   "stars": 36671,
    "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
    "kind": "suite",
    "security_grade": "safe",
@@ -65,7 +65,7 @@
   {
    "repo_full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
    "path": null,
-   "stars": 13096,
+   "stars": 13116,
    "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
    "kind": "suite",
    "security_grade": "safe",
@@ -75,7 +75,7 @@
   {
    "repo_full_name": "AgriciDaniel/claude-blog",
    "path": null,
-   "stars": 3181,
+   "stars": 3193,
    "description": "Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.",
    "kind": "suite",
    "security_grade": "safe",
@@ -85,7 +85,7 @@
   {
    "repo_full_name": "Illyism/seo-skills",
    "path": null,
-   "stars": 2666,
+   "stars": 2680,
    "description": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.",
    "kind": "suite",
    "security_grade": "safe",
@@ -95,7 +95,7 @@
   {
    "repo_full_name": "leopard627/fire-your-seo-agency",
    "path": null,
-   "stars": 1047,
+   "stars": 1050,
    "description": "Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다",
    "kind": "suite",
    "security_grade": "safe",
@@ -105,7 +105,7 @@
   {
    "repo_full_name": "AgriciDaniel/chatgpt-seo",
    "path": null,
-   "stars": 970,
+   "stars": 971,
    "description": "Turn a page, draft, or SEO export into a sourced fix plan inside ChatGPT.",
    "kind": "suite",
    "security_grade": "safe",
@@ -115,7 +115,7 @@
   {
    "repo_full_name": "joeseesun/qiaomu-seo",
    "path": null,
-   "stars": 488,
+   "stars": 490,
    "description": "Audit, diagnose, research, plan, implement, experiment on, and verify website SEO across Google, Bing, and AI-search surfaces. Use for technical SEO, ",
    "kind": "suite",
    "security_grade": "safe",
@@ -155,7 +155,7 @@
   {
    "repo_full_name": "akseolabs-seo/seo-coach",
    "path": null,
-   "stars": 334,
+   "stars": 336,
    "description": "An open-source AI SEO coach for beginners: practice on your own website, make evidence-based decisions, and track verifiable progress without expensive tools.",
    "kind": "suite",
    "security_grade": "safe",
@@ -165,7 +165,7 @@
   {
    "repo_full_name": "yan-labs/yan-skills",
    "path": null,
-   "stars": 326,
+   "stars": 327,
    "description": "Yan's agent skills collection — Google Trends SEO workflows, AI news, autopilot, and more. For Claude Code / Codex / Cursor.",
    "kind": "suite",
    "security_grade": "safe",
@@ -175,7 +175,7 @@
   {
    "repo_full_name": "beyondtahir/beyondseo",
    "path": null,
-   "stars": 303,
+   "stars": 304,
    "description": "Your AI SEO house. Audit your website, write useful content, compare competitors and plan backlinks inside your AI assistant. Free and open source.",
    "kind": "suite",
    "security_grade": "safe",
@@ -195,7 +195,7 @@
   {
    "repo_full_name": "seranking/seo-skills",
    "path": null,
-   "stars": 235,
+   "stars": 236,
    "description": "Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more.",
    "kind": "suite",
    "security_grade": "safe",
@@ -255,7 +255,7 @@
   {
    "repo_full_name": "IamRamgarhia/All-In-One-Free-SEO-Tool",
    "path": null,
-   "stars": 166,
+   "stars": 167,
    "description": "Free SEO tool — open-source, self-hosted alternative to Ahrefs, Semrush & Moz. 96 tools: site audits, rank tracking, keyword research, AI search visibility (ChatGPT, Perplexity, Gemini, AI Overviews), content briefs, backlinks, local SEO, white-label reports, and an agent that applies fixes. One-click Windows installer. No paid APIs required. MIT.",
    "kind": "suite",
    "security_grade": "safe",
@@ -305,7 +305,7 @@
   {
    "repo_full_name": "mykpono/ultimate-seo-geo",
    "path": null,
-   "stars": 117,
+   "stars": 119,
    "description": "SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.",
    "kind": "suite",
    "security_grade": "safe",
@@ -333,16 +333,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "KylonAI/self-driving-seo",
-   "path": null,
-   "stars": 103,
-   "description": "An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex.",
-   "kind": "suite",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "TheMattBerman/seo-kit",
    "path": null,
    "stars": 103,
@@ -350,6 +340,16 @@
    "kind": "suite",
    "security_grade": "safe",
    "language": "Shell",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "KylonAI/self-driving-seo",
+   "path": null,
+   "stars": 102,
+   "description": "An open-source SEO loop run by AI agents: Find, Draft, You publish, Watch. Packaged as Skills, scripts, and Automation templates for Kylon, Claude Code, or Codex.",
+   "kind": "suite",
+   "security_grade": "safe",
+   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -365,7 +365,7 @@
   {
    "repo_full_name": "kirillgreen/seo-machine",
    "path": null,
-   "stars": 77,
+   "stars": 79,
    "description": "SEO skill for Claude Code and Codex: from a product profile to published pages and weekly runs",
    "kind": "suite",
    "security_grade": "safe",
@@ -385,7 +385,7 @@
   {
    "repo_full_name": "agencia-conversion/agentic-seo-skills",
    "path": null,
-   "stars": 60,
+   "stars": 61,
    "description": "Agentic SEO operating system as a Claude Code plugin: project Wiki, DataForSEO workflows, content briefs, technical SEO, and human-approval gates.",
    "kind": "suite",
    "security_grade": "safe",
@@ -449,7 +449,7 @@
    "description": "Comprehensive SEO & AEO Claude Code plugin for agencies. Keyword research, technical audits, content optimization, local SEO, backlinks, and AI search optimization.",
    "kind": "suite",
    "security_grade": "safe",
-   "language": null,
+   "language": "JavaScript",
    "license": null
   },
   {
@@ -583,6 +583,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "searchfit/searchfit-seo",
+   "path": null,
+   "stars": 24,
+   "description": "Free AI-powered SEO toolkit for Claude Code. Audit sites, plan content, optimize pages, track AI visibility, and more",
+   "kind": "suite",
+   "security_grade": "safe",
+   "language": null,
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "calm-north/seojuice-skills",
    "path": null,
    "stars": 23,
@@ -600,16 +610,6 @@
    "kind": "suite",
    "security_grade": "safe",
    "language": "Python",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "searchfit/searchfit-seo",
-   "path": null,
-   "stars": 23,
-   "description": "Free AI-powered SEO toolkit for Claude Code. Audit sites, plan content, optimize pages, track AI visibility, and more",
-   "kind": "suite",
-   "security_grade": "safe",
-   "language": null,
    "license": "MIT"
   },
   {
@@ -935,7 +935,7 @@
   {
    "repo_full_name": "seo-skills/seo-audit-skill",
    "path": null,
-   "stars": 1282,
+   "stars": 1287,
    "description": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more.",
    "kind": "audit",
    "security_grade": "safe",
@@ -945,7 +945,7 @@
   {
    "repo_full_name": "Bhanunamikaze/Agentic-SEO-Skill",
    "path": null,
-   "stars": 1171,
+   "stars": 1189,
    "description": "An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.",
    "kind": "audit",
    "security_grade": "safe",
@@ -955,7 +955,7 @@
   {
    "repo_full_name": "AgriciDaniel/jev-seo",
    "path": null,
-   "stars": 1134,
+   "stars": 1137,
    "description": "Live SEO audit for any website from one homepage URL, judged by Jev. PDF, XLSX and Markdown reports.",
    "kind": "audit",
    "security_grade": "safe",
@@ -975,7 +975,7 @@
   {
    "repo_full_name": "JeffLi1993/seo-audit-skill",
    "path": null,
-   "stars": 797,
+   "stars": 798,
    "description": "SEO agent skill for OpenClaw,Claude Code, and AI agents. Generate beginner SEO audits and advanced technical SEO reports for any page.",
    "kind": "audit",
    "security_grade": "safe",
@@ -985,17 +985,17 @@
   {
    "repo_full_name": "iannuttall/seo",
    "path": null,
-   "stars": 695,
-   "description": "SEO for agent-native teams. Your agent gets your real Search Console, Google Analytics, Bing and crawl data through an MCP server and CLI, so it stops guessing.",
+   "stars": 697,
+   "description": "Fix your SEO and win customers from Google, ChatGPT and Claude. Your AI agent finds where Google and ChatGPT send your buyers to competitors, then fixes your pages to win them back.",
    "kind": "audit",
    "security_grade": "safe",
-   "language": "TypeScript",
+   "language": null,
    "license": "Apache-2.0"
   },
   {
    "repo_full_name": "umutxyp/Seo-Promt-Master",
    "path": null,
-   "stars": 611,
+   "stars": 612,
    "description": "Open-source SEO & GEO audit: a zero-dependency CLI (npx), an agent skill for Claude Code, Cursor, Codex, Gemini & Copilot, 47 SEO prompts and a cited Google/Bing/AI-search knowledge base. Checks robots.txt, sitemaps, canonicals, hreflang, schema, broken links, real-user Core Web Vitals and what 16 search & AI crawlers are served — then fixes them.",
    "kind": "audit",
    "security_grade": "safe",
@@ -1005,7 +1005,7 @@
   {
    "repo_full_name": "SNLabat/SEO-GEO-AEO-Skill",
    "path": null,
-   "stars": 360,
+   "stars": 361,
    "description": "SEO/GEO/AEO Audit Skill for Claude",
    "kind": "audit",
    "security_grade": "safe",
@@ -1035,7 +1035,7 @@
   {
    "repo_full_name": "spronta/crawlie",
    "path": null,
-   "stars": 140,
+   "stars": 141,
    "description": "Fast, free, open-source technical SEO + GEO crawler: built for humans and agents.",
    "kind": "audit",
    "security_grade": "safe",
@@ -1045,7 +1045,7 @@
   {
    "repo_full_name": "erick-bergamini/Shopify-Theme-Audit-Skill",
    "path": null,
-   "stars": 120,
+   "stars": 121,
    "description": "Claude Code skill that audits any Shopify theme for performance, SEO, AEO, and GEO in 90 seconds. 80+ checks, scored report, paste-in Liquid fixes",
    "kind": "audit",
    "security_grade": "safe",
@@ -1055,7 +1055,7 @@
   {
    "repo_full_name": "squirrelscan/skills",
    "path": null,
-   "stars": 113,
+   "stars": 114,
    "description": "Agent skills for squirrelscan, the website QA tool for your coding agent (360+ audit rules).",
    "kind": "audit",
    "security_grade": "safe",
@@ -1365,7 +1365,7 @@
   {
    "repo_full_name": "zhuyansen/new-term-radar",
    "path": null,
-   "stars": 2301,
+   "stars": 2302,
    "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
    "kind": "research",
    "security_grade": "safe",
@@ -1375,7 +1375,7 @@
   {
    "repo_full_name": "meka-im/google-trends-for-agent",
    "path": null,
-   "stars": 777,
+   "stars": 823,
    "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
    "kind": "research",
    "security_grade": "safe",
@@ -1395,7 +1395,7 @@
   {
    "repo_full_name": "avalonreset/legends-geogrid",
    "path": null,
-   "stars": 77,
+   "stars": 78,
    "description": "legends-geogrid: Open-source Google Maps rank checker, circular-lattice local rank tracker, Street View signage audit studio & vector PDF local SEO reports",
    "kind": "research",
    "security_grade": "safe",
@@ -1535,7 +1535,7 @@
   {
    "repo_full_name": "every-app/open-seo",
    "path": null,
-   "stars": 31158,
+   "stars": 31225,
    "description": "Open source alternative to Semrush and Ahrefs",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1545,7 +1545,7 @@
   {
    "repo_full_name": "AminForou/mcp-gsc",
    "path": null,
-   "stars": 2470,
+   "stars": 2476,
    "description": "Google Search Console Insights with Claude AI for SEOs",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1555,7 +1555,7 @@
   {
    "repo_full_name": "ankurmans/caldrin-search-oss",
    "path": null,
-   "stars": 941,
+   "stars": 943,
    "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1565,7 +1565,7 @@
   {
    "repo_full_name": "crawlseo/crawlseo",
    "path": null,
-   "stars": 751,
+   "stars": 753,
    "description": "Open-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MIT.",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1605,7 +1605,7 @@
   {
    "repo_full_name": "dataforseo/mcp-server-typescript",
    "path": null,
-   "stars": 272,
+   "stars": 273,
    "description": "DataForSEO API modelcontextprotocol server ",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1625,7 +1625,7 @@
   {
    "repo_full_name": "Suganthan-Mohanadasan/Suganthans-GSC-MCP",
    "path": null,
-   "stars": 209,
+   "stars": 210,
    "description": "An MCP server for Google Search Console. Ask Claude questions about your search data and get real answers. 36 tools: clicks from AI Overviews and AI Mode, quick wins, cannibalisation, content decay, CTR benchmarking, image SEO, alerting, the Indexing API, and your YouTube, Instagram, TikTok and X accounts.",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1675,7 +1675,7 @@
   {
    "repo_full_name": "duckduckdeploy/openseo",
    "path": null,
-   "stars": 85,
+   "stars": 86,
    "description": "Open Source Ahrefs & SEMrush",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1725,7 +1725,7 @@
   {
    "repo_full_name": "Suganthan-Mohanadasan/Suganthans-BigQuery-MCP-Server",
    "path": null,
-   "stars": 44,
+   "stars": 45,
    "description": "BigQuery MCP server for Claude — query any BigQuery dataset in natural language, with built-in SEO analysis tools for GSC bulk export data",
    "kind": "data_mcp",
    "security_grade": "safe",
@@ -1895,7 +1895,7 @@
   {
    "repo_full_name": "zubair-trabzada/geo-seo-claude",
    "path": null,
-   "stars": 12439,
+   "stars": 12453,
    "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
    "kind": "geo",
    "security_grade": "safe",
@@ -1915,7 +1915,7 @@
   {
    "repo_full_name": "onvoyage-ai/gtm-engineer-skills",
    "path": null,
-   "stars": 1390,
+   "stars": 1392,
    "description": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes",
    "kind": "geo",
    "security_grade": "safe",
@@ -1925,7 +1925,7 @@
   {
    "repo_full_name": "yaojingang/yao-geo-skills",
    "path": null,
-   "stars": 963,
+   "stars": 964,
    "description": "An open-source Skill collection for GEO content and workflows, continuously updated.",
    "kind": "geo",
    "security_grade": "safe",
@@ -1935,7 +1935,7 @@
   {
    "repo_full_name": "elmohq/elmo",
    "path": null,
-   "stars": 944,
+   "stars": 949,
    "description": "Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.",
    "kind": "geo",
    "security_grade": "safe",
@@ -1945,7 +1945,7 @@
   {
    "repo_full_name": "Fangx-AI/geo-doctor",
    "path": null,
-   "stars": 606,
+   "stars": 605,
    "description": "See if ChatGPT, Perplexity, DeepSeek & Doubao can actually read your website. Zero-dep GEO audit, 5-bot WAF check, RAG blind-QA & shareable HTML report.",
    "kind": "geo",
    "security_grade": "safe",
@@ -1985,7 +1985,7 @@
   {
    "repo_full_name": "danishashko/geo-aeo-tracker",
    "path": null,
-   "stars": 357,
+   "stars": 358,
    "description": "Free prompt tracker for ChatGPT, Gemini and Google AI Mode. Monitor brand mentions, citations and competitors by country. Self-hosted dashboard, CLI and MCP server.",
    "kind": "geo",
    "security_grade": "safe",
@@ -2005,7 +2005,7 @@
   {
    "repo_full_name": "ansvisor/ansvisor",
    "path": null,
-   "stars": 282,
+   "stars": 284,
    "description": "Open-source, growth-focused Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Google AI Overviews, Gemini, Claude, Perplexity, Copilot and Grok mention and cite your brand, then turn the gaps into actions and revenue. MIT, self-hostable, every formula open in code.",
    "kind": "geo",
    "security_grade": "safe",
@@ -2025,7 +2025,7 @@
   {
    "repo_full_name": "cxcscmu/AutoGEO",
    "path": null,
-   "stars": 242,
+   "stars": 243,
    "description": "[ICLR'26] AutoGEO: a Generative Engine Optimization framework to automatically learn generative engine preferences, and rewrite web contents for more traction.",
    "kind": "geo",
    "security_grade": "safe",
@@ -2035,7 +2035,7 @@
   {
    "repo_full_name": "Canonry/canonry",
    "path": null,
-   "stars": 235,
+   "stars": 236,
    "description": "Open-source, self-hosted, agent-first AEO and AI SEO platform (MIT). Track and act on brand mentions and citations across ChatGPT, Gemini, Claude, Perplexity, Grok, Muse and more.",
    "kind": "geo",
    "security_grade": "safe",
@@ -2065,7 +2065,7 @@
   {
    "repo_full_name": "Infrasity-Labs/dev-gtm-claude-skills",
    "path": null,
-   "stars": 213,
+   "stars": 212,
    "description": "Open-source Claude skills for GEO, AI discoverability, and developer GTM workflows. Built for developer-focused companies that want their documentation to be found, parsed, and cited by AI systems.",
    "kind": "geo",
    "security_grade": "safe",
@@ -2243,16 +2243,6 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "cooleryu/opengeo",
-   "path": null,
-   "stars": 25,
-   "description": "OpenGEO (getopengeo.com): Free, open-source (MIT) AI SEO & GEO skill for Claude Code, Codex, Antigravity & Cursor. Tracks AI search visibility from real ChatGPT & Google AI Overviews answers in a local browser (no extra API key), splits brand mentions from site citations, drafts edits from cited rival pages, and verifies fixes.",
-   "kind": "geo",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "followanton/sleepwalker",
    "path": null,
    "stars": 25,
@@ -2261,6 +2251,16 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "AGPL-3.0"
+  },
+  {
+   "repo_full_name": "cooleryu/opengeo",
+   "path": null,
+   "stars": 24,
+   "description": "OpenGEO (getopengeo.com): Free, open-source (MIT) AI SEO & GEO skill for Claude Code, Codex, Antigravity & Cursor. Tracks AI search visibility from real ChatGPT & Google AI Overviews answers in a local browser (no extra API key), splits brand mentions from site citations, drafts edits from cited rival pages, and verifies fixes.",
+   "kind": "geo",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
   },
   {
    "repo_full_name": "craftsail/craftsail-growth",
@@ -2333,6 +2333,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "open-aeo/open-aeo",
+   "path": null,
+   "stars": 12,
+   "description": "Self-hosted AEO citation monitor as an MCP server. Track if your domain is cited by Perplexity, runs inside Claude Desktop.",
+   "kind": "geo",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "koihq/koi",
    "path": null,
    "stars": 11,
@@ -2341,16 +2351,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "open-aeo/open-aeo",
-   "path": null,
-   "stars": 11,
-   "description": "Self-hosted AEO citation monitor as an MCP server. Track if your domain is cited by Perplexity, runs inside Claude Desktop.",
-   "kind": "geo",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "NOASSERTION"
   },
   {
    "repo_full_name": "petar-nauka/ai-visibility-skill",
@@ -2555,7 +2555,7 @@
   {
    "repo_full_name": "TheCraigHewitt/seomachine",
    "path": null,
-   "stars": 7697,
+   "stars": 7699,
    "description": "A specialized Claude Code workspace for creating long-form, SEO-optimized blog content for any business. This system helps you research, write, analyze, and optimize content that ranks well and serves your target audience.",
    "kind": "content",
    "security_grade": "safe",
@@ -2855,7 +2855,7 @@
   {
    "repo_full_name": "flaqai/backlink_skills",
    "path": null,
-   "stars": 966,
+   "stars": 968,
    "description": "Awesome skills for submitting url to free websites. Get more backlinks for your website to get more traffic.",
    "kind": "links",
    "security_grade": "safe",
@@ -2865,7 +2865,7 @@
   {
    "repo_full_name": "s87343472/backlink-pilot",
    "path": null,
-   "stars": 456,
+   "stars": 459,
    "description": "Automated backlink submission toolkit for indie hackers — submit your product to directory sites, awesome-lists, and search engines with one command",
    "kind": "links",
    "security_grade": "safe",
@@ -2885,7 +2885,7 @@
   {
    "repo_full_name": "chenchaoge/seo-ai-link",
    "path": null,
-   "stars": 79,
+   "stars": 81,
    "description": "独立站外链全流程Skill：竞品网站外链挖掘、外链库分类管理、AI自动发外链、外链收录回访，完整的可视化外链报表",
    "kind": "links",
    "security_grade": "safe",
@@ -2925,7 +2925,7 @@
   {
    "repo_full_name": "coreyhaines31/marketingskills",
    "path": null,
-   "stars": 67759,
+   "stars": 67960,
    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2935,7 +2935,7 @@
   {
    "repo_full_name": "Ryze-AI-Adgent/marketing-engineering-skills",
    "path": null,
-   "stars": 10119,
+   "stars": 10133,
    "description": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2945,7 +2945,7 @@
   {
    "repo_full_name": "nowork-studio/notfair-plugin",
    "path": null,
-   "stars": 4431,
+   "stars": 4434,
    "description": "Open-source SEO, GEO, and marketing skills for AI agents.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2955,7 +2955,7 @@
   {
    "repo_full_name": "aaron-he-zhu/aaron-marketing-skills",
    "path": null,
-   "stars": 3299,
+   "stars": 3300,
    "description": "120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE · CORE-EEAT · CITE · ECHO · SEND · ROAS · STAR · RAMP.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2965,7 +2965,7 @@
   {
    "repo_full_name": "zubair-trabzada/ai-marketing-claude",
    "path": null,
-   "stars": 3059,
+   "stars": 3063,
    "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2975,7 +2975,7 @@
   {
    "repo_full_name": "ReScienceLab/opc-skills",
    "path": null,
-   "stars": 1963,
+   "stars": 1964,
    "description": "Agent Skills for Solopreneurs",
    "kind": "marketing",
    "security_grade": "safe",
@@ -2985,7 +2985,7 @@
   {
    "repo_full_name": "tsingyuai/growth-lab",
    "path": null,
-   "stars": 1922,
+   "stars": 1924,
    "description": "An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth. 从代码到市场的开源端到端增长工具。理解产品、接入信息渠道、研究市场、执行增长行动，并基于真实数据自我改进。",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3003,19 +3003,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "kostja94/marketing-skills",
-   "path": null,
-   "stars": 1205,
-   "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output. Cursor, Claude Code, OpenClaw — no lock-in.",
-   "kind": "marketing",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "rampstackco/claude-skills",
    "path": null,
-   "stars": 1202,
+   "stars": 1208,
    "description": "Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3023,9 +3013,19 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "kostja94/marketing-skills",
+   "path": null,
+   "stars": 1206,
+   "description": "Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output. Cursor, Claude Code, OpenClaw — no lock-in.",
+   "kind": "marketing",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "boringmarketer/boring-marketing-skills",
    "path": null,
-   "stars": 1115,
+   "stars": 1127,
    "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3035,7 +3035,7 @@
   {
    "repo_full_name": "LeoYeAI/openclaw-marketing-skills",
    "path": null,
-   "stars": 1064,
+   "stars": 1065,
    "description": "33 battle-tested marketing skills for OpenClaw agents — Powered by MyClaw.ai",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3045,7 +3045,7 @@
   {
    "repo_full_name": "indranilbanerjee/digital-marketing-pro",
    "path": null,
-   "stars": 1041,
+   "stars": 1045,
    "description": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, human approval, and verifiable outputs. Best for Brands, Agencies and one person campanies.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3055,7 +3055,7 @@
   {
    "repo_full_name": "OpenClaudia/openclaudia-skills",
    "path": null,
-   "stars": 777,
+   "stars": 779,
    "description": "78 open-source marketing skills for Claude Code, Codex, and other AI coding agents. SEO, GEO, content, email, ads, analytics, and growth.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3075,7 +3075,7 @@
   {
    "repo_full_name": "unifapi-agent/agents",
    "path": null,
-   "stars": 637,
+   "stars": 640,
    "description": "Open-source marketing agents for Claude, ChatGPT, Codex, OpenClaw & Hermes. One plugin: SEO audits, GEO / AI-visibility, local SEO, KOL pricing, social listening & competitive intelligence from read-only public data over MCP.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3085,7 +3085,7 @@
   {
    "repo_full_name": "Pluviobyte/saas-growth-agents",
    "path": null,
-   "stars": 591,
+   "stars": 593,
    "description": "Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack with a Douyin comments skill. Works with Grok Bot, Muse, Dot, Hermes, OpenClaw, Claude Code and Codex.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3095,7 +3095,7 @@
   {
    "repo_full_name": "dgtldept/claude-marketing",
    "path": null,
-   "stars": 272,
+   "stars": 273,
    "description": "57 open-source Claude Code skills for marketers: scored Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO and AEO/GEO audits. Agent Skills format; works with Cursor, Copilot, Gemini CLI.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3105,7 +3105,7 @@
   {
    "repo_full_name": "Gingiris-1031/gingiris-skills",
    "path": null,
-   "stars": 214,
+   "stars": 226,
    "description": "Evidence-backed AI skills for research, content, SEO/GEO and growth. Bilingual guides, complete worked examples and task-based installation.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3125,7 +3125,7 @@
   {
    "repo_full_name": "marcosmodly/marketing-skill",
    "path": null,
-   "stars": 171,
+   "stars": 172,
    "description": "Claude Code plugin with 14 composable marketing skills: competitor research, content calendars, SEO briefs, ad copy, cold outreach, short-form video packages, and rules-aware community posting, plus a pipeline to publish via webhook or platform APIs.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3135,7 +3135,7 @@
   {
    "repo_full_name": "kursku/skills",
    "path": null,
-   "stars": 168,
+   "stars": 170,
    "description": "Catalogo com +2.300 skills para Claude AI — marketing, vendas, SEO, desenvolvimento e mais",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3145,7 +3145,7 @@
   {
    "repo_full_name": "hyperfx-ai/marketing-skills",
    "path": null,
-   "stars": 146,
+   "stars": 145,
    "description": "Marketing skills for AI agents — paid ads, social media, SEO, competitor research, creative generation, email, analytics, and more. Powered by Hyper MCP.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3185,7 +3185,7 @@
   {
    "repo_full_name": "LeadMagic/gtm-skills",
    "path": null,
-   "stars": 98,
+   "stars": 100,
    "description": "GTM agent skills for Claude Code, Codex, and GitHub Copilot: sales, marketing, SEO, RevOps, and customer research playbooks with templates.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3195,7 +3195,7 @@
   {
    "repo_full_name": "ScaleBrick/founder-marketing-skills",
    "path": null,
-   "stars": 96,
+   "stars": 97,
    "description": "Open-source marketing skills for founders. Keyword research, growth strategy, social search audit, competitor analysis. Install with npx skills.",
    "kind": "marketing",
    "security_grade": "safe",
@@ -3235,7 +3235,7 @@
   {
    "repo_full_name": "shalintripathi/saas-marketing-agents",
    "path": null,
-   "stars": 54,
+   "stars": 56,
    "description": "AI marketing agents for Claude Code: a B2B SaaS marketing team as a plugin. 98 agents in 17 disciplines, CATALYST orchestrator, 19 skills and a Campaign Board mod. SEO/AEO/GEO, content, paid, social, email, ABM, PLG, PMM, pricing, sales/presales, partners, analytics. Missing facts come back as [NEEDS INPUT], never invented. Also works in Cursor.",
    "kind": "marketing",
    "security_grade": "safe",
