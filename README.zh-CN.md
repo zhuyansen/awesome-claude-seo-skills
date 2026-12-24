@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-给 Claude Code、Codex 等 agent 用的开源 **Claude SEO skill、SEO MCP 服务和 GEO 工具**:综合 SEO skill、审计、关键词研究、Search Console 与 SEO 数据 MCP、AI 搜索可见性、内容写作和外链建设。共 337 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
+给 Claude Code、Codex 等 agent 用的开源 **Claude SEO skill、SEO MCP 服务和 GEO 工具**:综合 SEO skill、审计、关键词研究、Search Console 与 SEO 数据 MCP、AI 搜索可见性、内容写作和外链建设。共 339 个仓库,每个都由 [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top) 读过 README 并做了安全评级。
 
 带类型筛选的在线页面:**[https://agentskillshub.top/best/seo-tools/](https://agentskillshub.top/best/seo-tools/)** · 每 8 小时刷新
 
@@ -28,12 +28,12 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>🧰 综合 SEO Skill</b><br><sub>88 个仓库</sub><br><br><a href="https://github.com/devkindhq/github-seo-skill"><img src="assets/previews/devkindhq__github-seo-skill.jpg" width="260" alt="devkindhq/github-seo-skill"></a><br><sub>一个 skill 或 agent 包办审计、关键词、内容和技术检查。</sub><br><a href="#type-suite"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧰 综合 SEO Skill</b><br><sub>89 个仓库</sub><br><br><a href="https://github.com/devkindhq/github-seo-skill"><img src="assets/previews/devkindhq__github-seo-skill.jpg" width="260" alt="devkindhq/github-seo-skill"></a><br><sub>一个 skill 或 agent 包办审计、关键词、内容和技术检查。</sub><br><a href="#type-suite"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🩺 站点与页面审计</b><br><sub>43 个仓库</sub><br><br><a href="https://github.com/AgriciDaniel/jev-seo"><img src="assets/previews/AgriciDaniel__jev-seo.jpg" width="260" alt="AgriciDaniel/jev-seo"></a><br><sub>抓取站点或读取页面,列出要修的问题。</sub><br><a href="#type-audit"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🔎 关键词与排名研究</b><br><sub>17 个仓库</sub><br><br><a href="https://github.com/GroMarketing/keyword-planner-mcp"><img src="assets/previews/GroMarketing__keyword-planner-mcp.jpg" width="260" alt="GroMarketing/keyword-planner-mcp"></a><br><sub>找词、估算搜索需求、跟踪排名。</sub><br><a href="#type-research"><b>查看列表 →</b></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><b>🔌 SEO 数据 MCP 与监控面板</b><br><sub>36 个仓库</sub><br><br><a href="https://github.com/duckduckdeploy/openseo"><img src="assets/previews/duckduckdeploy__openseo.jpg" width="260" alt="duckduckdeploy/openseo"></a><br><sub>把 Search Console、抓取和 SEO 数据库的数据交给 agent,以及自托管面板。</sub><br><a href="#type-data_mcp"><b>查看列表 →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🔌 SEO 数据 MCP 与监控面板</b><br><sub>37 个仓库</sub><br><br><a href="https://github.com/duckduckdeploy/openseo"><img src="assets/previews/duckduckdeploy__openseo.jpg" width="260" alt="duckduckdeploy/openseo"></a><br><sub>把 Search Console、抓取和 SEO 数据库的数据交给 agent,以及自托管面板。</sub><br><a href="#type-data_mcp"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🤖 GEO 与 AI 搜索可见性</b><br><sub>66 个仓库</sub><br><br><a href="https://github.com/AlexjComeau/marmalade"><img src="assets/previews/AlexjComeau__marmalade.gif" width="260" alt="AlexjComeau/marmalade"></a><br><sub>在 AI 回答里的可见性:GEO、AEO、引用追踪。</sub><br><a href="#type-geo"><b>查看列表 →</b></a></td>
 <td align="center" valign="top" width="33%"><b>✍️ SEO 内容写作</b><br><sub>30 个仓库</sub><br><br><sub>为排名而写的文章、大纲和页面文案。</sub><br><a href="#type-content"><b>查看列表 →</b></a></td>
 </tr>
@@ -46,10 +46,10 @@
 ## 目录
 
 - [🧪 端到端实测](#tested)
-- [🧰 综合 SEO Skill](#type-suite) (88)
+- [🧰 综合 SEO Skill](#type-suite) (89)
 - [🩺 站点与页面审计](#type-audit) (43)
 - [🔎 关键词与排名研究](#type-research) (17)
-- [🔌 SEO 数据 MCP 与监控面板](#type-data_mcp) (36)
+- [🔌 SEO 数据 MCP 与监控面板](#type-data_mcp) (37)
 - [🤖 GEO 与 AI 搜索可见性](#type-geo) (66)
 - [✍️ SEO 内容写作](#type-content) (30)
 - [🔗 外链建设与外链审计](#type-links) (7)
@@ -102,23 +102,23 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.7k | Claude Code 的通用 SEO 技能，包含技术 SEO、E-E-A-T、schema、GEO/AEO、代理准备、外链、本地 SEO、电商、国际 SEO… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-seo/) |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36.8k | Claude Code 的通用 SEO 技能，包含技术 SEO、E-E-A-T、schema、GEO/AEO、代理准备、外链、本地 SEO、电商、国际 SEO… | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-seo/) |
 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | 13.1k | 开源 SEO MCP server 与 SEO、GEO skills，支持 Claude 进行关键词研究、排名跟踪、审计、反向链接及基于真实 GSC/GA4/… | [SAFE](https://agentskillshub.top/skill/Ryze-AI-Adgent/open-seo-mcp-claude-skills/) |
 | [AgriciDaniel/claude-blog](https://github.com/AgriciDaniel/claude-blog) | 3.2k | Claude Code 博客技能套件：30 子技能，5 个 agent，5-gate v1.9.0，支持谷歌排名和 AI 引用，持续开发中。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-blog/) |
 | [Illyism/seo-skills](https://github.com/Illyism/seo-skills) | 2.7k | Claude Code、Cursor 和 Codex 的 SEO skill：自动化、标题标签、博客更新、反向链接、客户旅程、视频转录和文案。 | [SAFE](https://agentskillshub.top/skill/Illyism/seo-skills/) |
 | [leopard627/fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | 1.1k | 自动审核优化SEO·AEO·GEO·LLMO·NEO的Claude Code技能，替代人工代理 | [SAFE](https://agentskillshub.top/skill/leopard627/fire-your-seo-agency/) |
 | [AgriciDaniel/chatgpt-seo](https://github.com/AgriciDaniel/chatgpt-seo) | 971 | 将页面、草稿或 SEO 导出内容转为 ChatGPT 中的有来源修复计划。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/chatgpt-seo/) |
 | [joeseesun/qiaomu-seo](https://github.com/joeseesun/qiaomu-seo) | 490 | 审计、诊断、研究、规划、实施、实验和验证网站在Google、Bing及AI搜索的SEO技术。 | [SAFE](https://agentskillshub.top/skill/joeseesun/qiaomu-seo/) |
-| [inhouseseo/superseo-skills](https://github.com/inhouseseo/superseo-skills) | 447 | 11 个 SEO Claude skill：页面、链接、文章、E-E-A-T、语义差距审计；方法来自 Koray Tuğberk、Kyle Roof、Lily… | [SAFE](https://agentskillshub.top/skill/inhouseseo/superseo-skills/) |
-| [ViryaZheng/recomby-geo](https://github.com/ViryaZheng/recomby-geo) | 434 | GEO 领域 AI 员工开源方案，包含 GEO Skills 包和精选 agent 及办公 CLI 列表。 | [SAFE](https://agentskillshub.top/skill/ViryaZheng/recomby-geo/) |
+| [inhouseseo/superseo-skills](https://github.com/inhouseseo/superseo-skills) | 449 | 11 个 SEO Claude skill：页面、链接、文章、E-E-A-T、语义差距审计；方法来自 Koray Tuğberk、Kyle Roof、Lily… | [SAFE](https://agentskillshub.top/skill/inhouseseo/superseo-skills/) |
+| [ViryaZheng/recomby-geo](https://github.com/ViryaZheng/recomby-geo) | 433 | GEO 领域 AI 员工开源方案，包含 GEO Skills 包和精选 agent 及办公 CLI 列表。 | [SAFE](https://agentskillshub.top/skill/ViryaZheng/recomby-geo/) |
 | [mars-tw/open-seo-advisor-skill](https://github.com/mars-tw/open-seo-advisor-skill) | 356 | 开源可携带的全域 SEO 顾问技能，支持多行业 SEO 检查修复与内容产出 | [SAFE](https://agentskillshub.top/skill/mars-tw/open-seo-advisor-skill/) |
-| [akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach) | 336 | AK设计的免费开源AI SEO陪跑教练，适合SEO新手和小品牌网站 | [SAFE](https://agentskillshub.top/skill/akseolabs-seo/seo-coach/) |
-| [yan-labs/yan-skills](https://github.com/yan-labs/yan-skills) | 327 | Yan 的 agent skills 集合——Google Trends SEO 工作流、AI 新闻、autopilot 等，适用于 Claude Code… | [SAFE](https://agentskillshub.top/skill/yan-labs/yan-skills/) |
-| [beyondtahir/beyondseo](https://github.com/beyondtahir/beyondseo) | 304 | 完整SEO工具：原生爬虫、SEO/AEO/GEO、内容、竞品和声誉，含206发布源和定制反链方案，无需API密钥。 | [SAFE](https://agentskillshub.top/skill/beyondtahir/beyondseo/) |
-| [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 269 | Signpost 包含16个SEO/GEO agent技能，aaron-marketing-skills仓库；本仓库保留20技能版本v9.9.12。安装：np… | [SAFE](https://agentskillshub.top/skill/aaron-he-zhu/seo-geo-claude-skills/) |
-| [seranking/seo-skills](https://github.com/seranking/seo-skills) | 236 | Claude SEO Skills：用于 SE Ranking MCP server，涵盖内容简报、审计、关键词集群和 GEO。 | [SAFE](https://agentskillshub.top/skill/seranking/seo-skills/) |
+| [akseolabs-seo/seo-coach](https://github.com/akseolabs-seo/seo-coach) | 338 | AK设计的免费开源AI SEO陪跑教练，适合SEO新手和小品牌网站 | [SAFE](https://agentskillshub.top/skill/akseolabs-seo/seo-coach/) |
+| [yan-labs/yan-skills](https://github.com/yan-labs/yan-skills) | 326 | Yan 的 agent skills 集合——Google Trends SEO 工作流、AI 新闻、autopilot 等，适用于 Claude Code… | [SAFE](https://agentskillshub.top/skill/yan-labs/yan-skills/) |
+| [beyondtahir/beyondseo](https://github.com/beyondtahir/beyondseo) | 307 | 完整SEO工具：原生爬虫、SEO/AEO/GEO、内容、竞品和声誉，含206发布源和定制反链方案，无需API密钥。 | [SAFE](https://agentskillshub.top/skill/beyondtahir/beyondseo/) |
+| [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 270 | Signpost 包含16个SEO/GEO agent技能，aaron-marketing-skills仓库；本仓库保留20技能版本v9.9.12。安装：np… | [SAFE](https://agentskillshub.top/skill/aaron-he-zhu/seo-geo-claude-skills/) |
+| [seranking/seo-skills](https://github.com/seranking/seo-skills) | 237 | Claude SEO Skills：用于 SE Ranking MCP server，涵盖内容简报、审计、关键词集群和 GEO。 | [SAFE](https://agentskillshub.top/skill/seranking/seo-skills/) |
 | [Bomx/distribb-skill](https://github.com/Bomx/distribb-skill) | 214 | Distribb CLI、Claude、Codex、Hermes、OpenClaw 技能支持 AI 驱动的 SEO，使用 AI 写作并通过 Distribb… | [SAFE](https://agentskillshub.top/skill/Bomx/distribb-skill/) |
-| [zubair-trabzada/dataforseo-claude](https://github.com/zubair-trabzada/dataforseo-claude) | 188 | Claude Code 的 SEO 工具，基于 DataForSEO。13 个 skill、5 个 subagent，支持关键词、排名、反向链接、技术爬取、竞… | [SAFE](https://agentskillshub.top/skill/zubair-trabzada/dataforseo-claude/) |
+| [zubair-trabzada/dataforseo-claude](https://github.com/zubair-trabzada/dataforseo-claude) | 189 | Claude Code 的 SEO 工具，基于 DataForSEO。13 个 skill、5 个 subagent，支持关键词、排名、反向链接、技术爬取、竞… | [SAFE](https://agentskillshub.top/skill/zubair-trabzada/dataforseo-claude/) |
 | [yaojingang/GEOHub](https://github.com/yaojingang/GEOHub) | 176 | GEOHub：基于证据的GEO和SEO智能体技能，支持发现、诊断、内容、测量和SEO规划。 | [SAFE](https://agentskillshub.top/skill/yaojingang/GEOHub/) |
 | [AgriciDaniel/seo-os](https://github.com/AgriciDaniel/seo-os) | 170 | SEO Office 是一个本地优先的 SEO 代理操作系统，包含 claw3d UI、claude-seo 专家和营销策略，作为私有仓库分发给非技术社区。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/seo-os/) |
 | [garrettjsmith/localseoskills](https://github.com/garrettjsmith/localseoskills) | 168 | 开源 Claude 本地 SEO 工具，提供 skills、工具集成和自动化模板 | [SAFE](https://agentskillshub.top/skill/garrettjsmith/localseoskills/) |
@@ -142,10 +142,10 @@
 | [199-biotechnologies/claude-skill-seo-geo-optimizer](https://github.com/199-biotechnologies/claude-skill-seo-geo-optimizer) | 56 | 适用于SEO/GEO优化的Claude skill，支持内容分析、实体提取、schema生成和多格式审计报告。 | [SAFE](https://agentskillshub.top/skill/199-biotechnologies/claude-skill-seo-geo-optimizer/) |
 | [XuanRanL/loamwright-SEO-Skill](https://github.com/XuanRanL/loamwright-SEO-Skill) | 54 | 面向Claude Code的生产级SEO和地理内容工厂，支持研究、写作、校对、优化、发布和监控。 | [SAFE](https://agentskillshub.top/skill/XuanRanL/loamwright-SEO-Skill/) |
 | [mangollc/claude-seo-skill](https://github.com/mangollc/claude-seo-skill) | 48 | 面向机构的Claude Code SEO与AEO插件，支持关键词研究、技术审计、内容优化、本地SEO、外链和AI搜索优化。 | [SAFE](https://agentskillshub.top/skill/mangollc/claude-seo-skill/) |
+| [RomeoSEO/seo-skills](https://github.com/RomeoSEO/seo-skills) | 47 | 48 个 SEO、AEO、LLM SEO、GEO 和 parasite SEO skill，适用于 Claude Code、Codex 和 AI agent。… | [SAFE](https://agentskillshub.top/skill/RomeoSEO/seo-skills/) |
 | [tipsai/product-seo](https://github.com/tipsai/product-seo) | 42 | Claude Code 和 Codex 的 SEO skill：用自己的 Search Console 数据从搜索获取更多注册，基于实际工作而非清单。 | [SAFE](https://agentskillshub.top/skill/tipsai/product-seo/) |
 | [sergekostenchuk/seo-llm-skill-cluster](https://github.com/sergekostenchuk/seo-llm-skill-cluster) | 40 | 基于任务计划的SEO和LLM友好型网站技能集群 | [SAFE](https://agentskillshub.top/skill/sergekostenchuk/seo-llm-skill-cluster/) |
 | [NicoSKOOL/the-four-systems](https://github.com/NicoSKOOL/the-four-systems) | 39 | 四个由 Claude Code 触发的 SEO 技能，共享仪表盘更新，支持定时自动运行。 | [SAFE](https://agentskillshub.top/skill/NicoSKOOL/the-four-systems/) |
-| [RomeoSEO/seo-skills](https://github.com/RomeoSEO/seo-skills) | 39 | 48 个 SEO、AEO、LLM SEO、GEO 和 parasite SEO skill，适用于 Claude Code、Codex 和 AI agent。… | [SAFE](https://agentskillshub.top/skill/RomeoSEO/seo-skills/) |
 | [deeployCO/youtube-seo-skills](https://github.com/deeployCO/youtube-seo-skills) | 38 | Claude Code 的高级 YouTube SEO 技能套件，含审计、优化、关键词、缩略图和竞品分析脚本。 | [SAFE](https://agentskillshub.top/skill/deeployCO/youtube-seo-skills/) |
 | [lhitches/claude-seo-skills](https://github.com/lhitches/claude-seo-skills) | 33 | 29个免费Claude Skills用于SEO和AI搜索，适用于Claude Desktop。 | [SAFE](https://agentskillshub.top/skill/lhitches/claude-seo-skills/) |
 | [rankmyseo/skills](https://github.com/rankmyseo/skills) | 30 | 用于 SEO 的 agent skill：借助 RankMySEO、Search Console 和 GA4 规划、构建、发布和维护网站。草稿。 | [SAFE](https://agentskillshub.top/skill/rankmyseo/skills/) |
@@ -171,23 +171,24 @@
 | [saadsalmankhan/entity-seo-skill](https://github.com/saadsalmankhan/entity-seo-skill) | 11 | 为个人或品牌名排名第一的 Claude skill 和操作手册，包含站内 SEO、JSON-LD 实体图、站外权威及免费 GSC 排名自动化，MIT 许可。 | [SAFE](https://agentskillshub.top/skill/saadsalmankhan/entity-seo-skill/) |
 | [devkindhq/github-seo-skill](https://github.com/devkindhq/github-seo-skill) | 10 | 用于 GitHub SEO 的 Agent Skill：仓库审计、面向搜索的 README、发布前扫描与 MCP 注册表收录。 | [SAFE](https://agentskillshub.top/skill/devkindhq/github-seo-skill/) |
 | [nexscope-ai/ecommerce-seo-geo-skills](https://github.com/nexscope-ai/ecommerce-seo-geo-skills) | 9 | 电商SEO、地理定位、结构化数据、产品列表优化、关键词差距和买家意图内容的通用技能。 | [SAFE](https://agentskillshub.top/skill/nexscope-ai/ecommerce-seo-geo-skills/) |
+| [ouranos-labs/pseolint](https://github.com/ouranos-labs/pseolint) | 9 | 发布前防护pSEO垃圾邮件，审计页面关系，AI筛查，支持8个LLM，含本地遥测和成本限制，MCP服务器。 | [SAFE](https://agentskillshub.top/skill/ouranos-labs/pseolint/) |
 | [frankchiu-dev/proof-first-seo](https://github.com/frankchiu-dev/proof-first-seo) | 8 | 白话文商学院的10组SEO Agent Skills与52项可验算检测，有数据就验证，缺则说明并继续，支持Codex、Claude Code与离线CSV练习。 | [SAFE](https://agentskillshub.top/skill/frankchiu-dev/proof-first-seo/) |
 | [kevinwowo/waimao-seo-audit](https://github.com/kevinwowo/waimao-seo-audit) | 8 | 外贸独立站 SEO 审计，含整站审计、关键词聚类、Fan-Out 覆盖度和白标 HTML 报告及 Excel，支持 Claude Code 插件。 | [SAFE](https://agentskillshub.top/skill/kevinwowo/waimao-seo-audit/) |
-| [ouranos-labs/pseolint](https://github.com/ouranos-labs/pseolint) | 8 | 发布前防护pSEO垃圾邮件，审计页面关系，AI筛查，支持8个LLM，含本地遥测和成本限制，MCP服务器。 | [SAFE](https://agentskillshub.top/skill/ouranos-labs/pseolint/) |
 | [sayiyla/sayiyla-seo-ajan](https://github.com/sayiyla/sayiyla-seo-ajan) | 8 | 土耳其语优先的 SEO、AEO 和 GEO agent：网页校对、描述撰写、网站审计。Claude Code 插件及独立 Node 工具。MIT。 | [SAFE](https://agentskillshub.top/skill/sayiyla/sayiyla-seo-ajan/) |
 | [sunlin-xiaonai/web-cafe-seo-agent-skill](https://github.com/sunlin-xiaonai/web-cafe-seo-agent-skill) | 8 | 使用 Codex 的 Web.Cafe SEO Agent，支持隐藏浏览器执行和聊天内结果。 | [SAFE](https://agentskillshub.top/skill/sunlin-xiaonai/web-cafe-seo-agent-skill/) |
 | [venomous2/opencode-seo](https://github.com/venomous2/opencode-seo) | 8 | OpenCode 的 AI 原生 SEO 平台，包含规则引擎、SEO 代码检查、修复引擎、引用评分、漂移监控和图表报告。 | [SAFE](https://agentskillshub.top/skill/venomous2/opencode-seo/) |
 | [affilino/ecommerce-seo-audit-skill](https://github.com/affilino/ecommerce-seo-audit-skill) | 7 | 电商SEO审计技能，提供产品页、分类页、技术SEO、日志分析和竞品调研等全面审计，支持Claude Code等AI编码助手。 | [SAFE](https://agentskillshub.top/skill/affilino/ecommerce-seo-audit-skill/) |
 | [freyships/directory-seo-audits](https://github.com/freyships/directory-seo-audits) | 7 | 目录网站的 8 项 SEO 审计，涵盖从创意到上线后，适用于 Letaido、Claude Code 和任何 agent 的 skill，使用 Ahrefs。 | [SAFE](https://agentskillshub.top/skill/freyships/directory-seo-audits/) |
+| [ifyour/gefei-seo-skill](https://github.com/ifyour/gefei-seo-skill) | 7 | 一个将 gefei 的 Google SEO 经验转化为 AI 知识库的 MCP skill，涵盖 KGR、站内/技术 SEO、外链建设、程序化 SEO 及… | [SAFE](https://agentskillshub.top/skill/ifyour/gefei-seo-skill/) |
 | [rocketmandrey/seo-standup](https://github.com/rocketmandrey/seo-standup) | 7 | SEO skill：用于 AI agent，15 分钟站会，讲解如何根据现有需求设计网站。不使用付费 API。 | [SAFE](https://agentskillshub.top/skill/rocketmandrey/seo-standup/) |
 | [shalintripathi/organic-os](https://github.com/shalintripathi/organic-os) | 7 | 使用 Claude 在自己网站上运行持续的 SEO/AEO 增长循环，提取 GA4 和 Search Console 数据，提出并应用经批准的修复，验证效果并… | [SAFE](https://agentskillshub.top/skill/shalintripathi/organic-os/) |
 | [vamsireddy4/search-os](https://github.com/vamsireddy4/search-os) | 7 | Claude Code skill：SEO/AEO/GEO/AI可见性，覆盖Google、Bing、ChatGPT、Claude、Perplexity、AI… | [SAFE](https://agentskillshub.top/skill/vamsireddy4/search-os/) |
 | [AndreasH96/seo-geo-consultant](https://github.com/AndreasH96/seo-geo-consultant) | 6 | Claude Code 插件：高级 SEO 和 GEO 顾问，负责技术 SEO、结构化数据和 AI 搜索可见性审核与实施。 | [SAFE](https://agentskillshub.top/skill/AndreasH96/seo-geo-consultant/) |
 | [CrazySwami/wordpress-dev-skills](https://github.com/CrazySwami/wordpress-dev-skills) | 6 | Claude Code 的完整 WordPress 开发与自动化工具包，包含 Docker、Playground、白标、SEO、视觉质量检测和性能优化技能 | [SAFE](https://agentskillshub.top/skill/CrazySwami/wordpress-dev-skills/) |
 | [WordRocket/claude-seo-skills](https://github.com/WordRocket/claude-seo-skills) | 6 | Claude 的 9 个免费 SEO skill：审计、本地 SEO 页面、AI Overviews 可见度、外链、恢复方案，用 WordRocket 发布 | [SAFE](https://agentskillshub.top/skill/WordRocket/claude-seo-skills/) |
-| [ifyour/gefei-seo-skill](https://github.com/ifyour/gefei-seo-skill) | 6 | 一个将 gefei 的 Google SEO 经验转化为 AI 知识库的 MCP skill，涵盖 KGR、站内/技术 SEO、外链建设、程序化 SEO 及… | [SAFE](https://agentskillshub.top/skill/ifyour/gefei-seo-skill/) |
 | [oiov/overseas-web-seo](https://github.com/oiov/overseas-web-seo) | 6 | 出海 SEO/GEO skill：找词判词、新词站 SOP、养老站、AI 搜索、外链与流量诊断，用于 Claude Code、Codex 等 AI Agent | [SAFE](https://agentskillshub.top/skill/oiov/overseas-web-seo/) |
 | [cheng-sir-0038/seo-diagnosis-agent](https://github.com/cheng-sir-0038/seo-diagnosis-agent) | 5 | 具备只读工具循环和 Web 工作区的 SEO 诊断 agent | [SAFE](https://agentskillshub.top/skill/cheng-sir-0038/seo-diagnosis-agent/) |
+| [email-marketing-skills-hub/seo-geo-aeo-optimizer-skills](https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills) | 5 | 19 个 Agent Skill，用于技术 SEO、GEO、AEO、AI 搜索适配、外链、内链及内容规划，将更多自然流量转化为销售线索与收入。 | [SAFE](https://agentskillshub.top/skill/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills/) |
 | [owensky-dev/seo-gsc-ga4-analyst](https://github.com/owensky-dev/seo-gsc-ga4-analyst) | 5 | 使用 Google Search Console 和 GA4 数据进行本地 SEO 分析的 Codex skill | [SAFE](https://agentskillshub.top/skill/owensky-dev/seo-gsc-ga4-analyst/) |
 | [skills-sh/claude-seo](https://github.com/skills-sh/claude-seo) | 5 | Claude Code 的 skill，含 13 个 SEO 命令——技术审计、内容和自动 agent | [SAFE](https://agentskillshub.top/skill/skills-sh/claude-seo/) |
 
@@ -208,14 +209,13 @@
 | [Bhanunamikaze/Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) | 1.2k | 面向Antigravity、Codex、Claude的LLM SEO分析技能，含16子技能、10专家agent和88辅助脚本。 | [SAFE](https://agentskillshub.top/skill/Bhanunamikaze/Agentic-SEO-Skill/) |
 | [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | 1.1k | 实时 SEO 审核任意网站，仅需一个首页 URL，由 Jev 评判。支持 PDF、XLSX 和 Markdown 报告。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/jev-seo/) |
 | [tigerless-labs/seo-ops](https://github.com/tigerless-labs/seo-ops) | 992 | SEO基础检查Agent Skill：输入URL，获得爬虫视角的通过/失败报告，含证据，26项结构检查，无LLM，确定性。 | [SAFE](https://agentskillshub.top/skill/tigerless-labs/seo-ops/) |
-| [JeffLi1993/seo-audit-skill](https://github.com/JeffLi1993/seo-audit-skill) | 798 | 适用于 OpenClaw、Claude Code 和 AI agents 的 SEO agent skill，生成初级 SEO 审核和高级技术 SEO 报告。 | [SAFE](https://agentskillshub.top/skill/JeffLi1993/seo-audit-skill/) |
-| [iannuttall/seo](https://github.com/iannuttall/seo) | 697 | 通过本地CLI和MCP服务器，使用自有爬虫、Search Console和GA4数据提供70多种SEO审计工具。 | [SAFE](https://agentskillshub.top/skill/iannuttall/seo/) |
-| [umutxyp/Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 612 | Google SEO 完整文档，作为 AI 提示工具，映射路由、审核页面并逐步修复问题。 | [SAFE](https://agentskillshub.top/skill/umutxyp/Seo-Promt-Master/) |
-| [SNLabat/SEO-GEO-AEO-Skill](https://github.com/SNLabat/SEO-GEO-AEO-Skill) | 361 | Claude 的 SEO/GEO/AEO 审计技能 | [SAFE](https://agentskillshub.top/skill/SNLabat/SEO-GEO-AEO-Skill/) |
+| [JeffLi1993/seo-audit-skill](https://github.com/JeffLi1993/seo-audit-skill) | 797 | 适用于 OpenClaw、Claude Code 和 AI agents 的 SEO agent skill，生成初级 SEO 审核和高级技术 SEO 报告。 | [SAFE](https://agentskillshub.top/skill/JeffLi1993/seo-audit-skill/) |
+| [iannuttall/seo](https://github.com/iannuttall/seo) | 698 | 通过本地CLI和MCP服务器，使用自有爬虫、Search Console和GA4数据提供70多种SEO审计工具。 | [SAFE](https://agentskillshub.top/skill/iannuttall/seo/) |
+| [umutxyp/Seo-Promt-Master](https://github.com/umutxyp/Seo-Promt-Master) | 613 | Google SEO 完整文档，作为 AI 提示工具，映射路由、审核页面并逐步修复问题。 | [SAFE](https://agentskillshub.top/skill/umutxyp/Seo-Promt-Master/) |
+| [SNLabat/SEO-GEO-AEO-Skill](https://github.com/SNLabat/SEO-GEO-AEO-Skill) | 364 | Claude 的 SEO/GEO/AEO 审计技能 | [SAFE](https://agentskillshub.top/skill/SNLabat/SEO-GEO-AEO-Skill/) |
 | [squirrelscan/squirrelscan](https://github.com/squirrelscan/squirrelscan) | 356 | 针对编码 agent 的网站 QA 工具，涵盖 SEO、性能、安全、无障碍和 agent 体验的 300 多条审核规则 | [SAFE](https://agentskillshub.top/skill/squirrelscan/squirrelscan/) |
 | [aleksandr-alhoff/seo-landing](https://github.com/aleksandr-alhoff/seo-landing) | 213 | 为 AI 编码 agent 提供高级技术 SEO 工程师能力，构建高性能技术优化的 SEO 着陆页，达到 100/100 Google PageSpeed 和… | [SAFE](https://agentskillshub.top/skill/aleksandr-alhoff/seo-landing/) |
 | [spronta/crawlie](https://github.com/spronta/crawlie) | 141 | 快速免费开源技术SEO和地理爬虫，适用于人类和agent。 | [SAFE](https://agentskillshub.top/skill/spronta/crawlie/) |
-| [erick-bergamini/Shopify-Theme-Audit-Skill](https://github.com/erick-bergamini/Shopify-Theme-Audit-Skill) | 121 | Claude Code skill，90 秒审计 Shopify 主题性能、SEO、AEO 和 GEO，含 80+ 检查、评分报告与 Liquid 修复。 | [SAFE](https://agentskillshub.top/skill/erick-bergamini/Shopify-Theme-Audit-Skill/) |
 | [squirrelscan/skills](https://github.com/squirrelscan/skills) | 114 | squirrelscan 的 Agent 技能，网站 QA 工具，包含 300 多条审计规则。 | [SAFE](https://agentskillshub.top/skill/squirrelscan/skills/) |
 | [Snippet-Digital-Agency/tech-seo-audit-skill](https://github.com/Snippet-Digital-Agency/tech-seo-audit-skill) | 71 | Claude 的技术 SEO 审计技能 | [SAFE](https://agentskillshub.top/skill/Snippet-Digital-Agency/tech-seo-audit-skill/) |
 | [wojcikdominik/openspider](https://github.com/wojcikdominik/openspider) | 66 | 开源网站爬虫与技术 SEO 审计工具，供 AI agents 和人类使用（macOS、Windows）。Rust + Tauri，原生支持 MCP。 | [SAFE](https://agentskillshub.top/skill/wojcikdominik/openspider/) |
@@ -247,6 +247,7 @@
 | [cihantopac/searvex](https://github.com/cihantopac/searvex) | 5 | 开源网站与仓库 SEO/GEO 审计工具：根因分组、编码 agent 修复提示及可回滚的安全代码修复，提供 CLI 和 Claude Code 插件。 | [SAFE](https://agentskillshub.top/skill/cihantopac/searvex/) |
 | [jgoullet/seo-geo-audit](https://github.com/jgoullet/seo-geo-audit) | 5 | Claude Code/Claude.ai 的 SEO-GEO 系统：5 个 skill，涵盖技术SEO、AI可见性和竞品分析，默认英文 | [SAFE](https://agentskillshub.top/skill/jgoullet/seo-geo-audit/) |
 | [vdalhambra/siteaudit-mcp](https://github.com/vdalhambra/siteaudit-mcp) | 5 | 针对任意网址的即时SEO、性能和安全审计，AI代理的MCP服务器 | [SAFE](https://agentskillshub.top/skill/vdalhambra/siteaudit-mcp/) |
+| [erick-bergamini/Shopify-Theme-Audit-Skill](https://github.com/erick-bergamini/Shopify-Theme-Audit-Skill) | 3 | Claude Code skill，90 秒审计 Shopify 主题性能、SEO、AEO 和 GEO，含 80+ 检查、评分报告与 Liquid 修复。 | [SAFE](https://agentskillshub.top/skill/erick-bergamini/Shopify-Theme-Audit-Skill/) |
 
 <a id="type-research"></a>
 ## 🔎 关键词与排名研究
@@ -262,7 +263,7 @@
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
 | [zhuyansen/new-term-radar](https://github.com/zhuyansen/new-term-radar) | 2.3k | 每日追踪新AI术语：新模型、产品和仓库名称，来自X、Hugging Face、GitHub和网站地图。 | [SAFE](https://agentskillshub.top/skill/zhuyansen/new-term-radar/) |
-| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 823 | 开源 (MIT) pytrends 替代方案，适用于 AI agents、CLI 和 MCP，通过 59 个 Google Ads 锚点校准每日搜索量 | [SAFE](https://agentskillshub.top/skill/meka-im/google-trends-for-agent/) |
+| [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 866 | 开源 (MIT) pytrends 替代方案，适用于 AI agents、CLI 和 MCP，通过 59 个 Google Ads 锚点校准每日搜索量 | [SAFE](https://agentskillshub.top/skill/meka-im/google-trends-for-agent/) |
 | [AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow](https://github.com/AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow) | 89 | 该工作流使用 n8n、Gemini 和 DataForSEO 创建 AI 代理，监控竞争对手，发现关键词空缺，自动写博客。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/Keywordo-kun-AI-SEO-Agent-n8n-Workflow/) |
 | [avalonreset/legends-geogrid](https://github.com/avalonreset/legends-geogrid) | 78 | 开源 Google 地图排名检查器：商家 SEO 研究、关键词分析、街道地图和可执行报告，成本与 DataForSEO 相当。 | [SAFE](https://agentskillshub.top/skill/avalonreset/legends-geogrid/) |
 | [AgriciDaniel/dataforseo-agent](https://github.com/AgriciDaniel/dataforseo-agent) | 40 | 用通俗语言提问 SEO，终端查看 DataForSEO 图表、表格和地图，付费前先看价格。 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/dataforseo-agent/) |
@@ -291,13 +292,13 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [every-app/open-seo](https://github.com/every-app/open-seo) | 31.2k | Semrush 和 Ahrefs 的开源替代方案 | [SAFE](https://agentskillshub.top/skill/every-app/open-seo/) |
+| [every-app/open-seo](https://github.com/every-app/open-seo) | 31.4k | Semrush 和 Ahrefs 的开源替代方案 | [SAFE](https://agentskillshub.top/skill/every-app/open-seo/) |
 | [AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc) | 2.5k | 结合 Claude AI 的 Google Search Console Insights，助力 SEO 分析 | [SAFE](https://agentskillshub.top/skill/AminForou/mcp-gsc/) |
-| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 943 | 带有 MCP 服务器的 SEO 和 AI 可见性平台，支持使用自有服务商密钥在 Cloudflare 上自托管。 | [SAFE](https://agentskillshub.top/skill/ankurmans/caldrin-search-oss/) |
-| [crawlseo/crawlseo](https://github.com/crawlseo/crawlseo) | 753 | 开源SEO监控，集成GSC、网站爬虫和核心网页指标于一体。 | [SAFE](https://agentskillshub.top/skill/crawlseo/crawlseo/) |
+| [ankurmans/caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss) | 942 | 带有 MCP 服务器的 SEO 和 AI 可见性平台，支持使用自有服务商密钥在 Cloudflare 上自托管。 | [SAFE](https://agentskillshub.top/skill/ankurmans/caldrin-search-oss/) |
+| [crawlseo/crawlseo](https://github.com/crawlseo/crawlseo) | 755 | 开源SEO监控，集成GSC、网站爬虫和核心网页指标于一体。 | [SAFE](https://agentskillshub.top/skill/crawlseo/crawlseo/) |
 | [avansaber/seo-monster](https://github.com/avansaber/seo-monster) | 486 | SEOMonster：基于用户凭证的本地MCP服务器，支持Google Search Console、GA4、PageSpeed Insights和Cloud… | [SAFE](https://agentskillshub.top/skill/avansaber/seo-monster/) |
 | [saurabhsharma2u/search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp) | 346 | 搜索与分析数据基础设施，支持Google Search Console、Bing Webmaster Tools、Google Adsense和GA4，适用于… | [SAFE](https://agentskillshub.top/skill/saurabhsharma2u/search-console-mcp/) |
-| [ahonn/mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) | 296 | MCP 服务器，提供 Google Search Console 访问服务 | [SAFE](https://agentskillshub.top/skill/ahonn/mcp-server-gsc/) |
+| [ahonn/mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) | 297 | MCP 服务器，提供 Google Search Console 访问服务 | [SAFE](https://agentskillshub.top/skill/ahonn/mcp-server-gsc/) |
 | [dataforseo/mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) | 273 | DataForSEO API 的 modelcontextprotocol 服务器 | [SAFE](https://agentskillshub.top/skill/dataforseo/mcp-server-typescript/) |
 | [cnych/seo-mcp](https://github.com/cnych/seo-mcp) | 259 | 基于Ahrefs数据的免费SEO工具MCP服务，包含反向链接和关键词建议等功能。 | [SAFE](https://agentskillshub.top/skill/cnych/seo-mcp/) |
 | [Suganthan-Mohanadasan/Suganthans-GSC-MCP](https://github.com/Suganthan-Mohanadasan/Suganthans-GSC-MCP) | 210 | 一个用于Google Search Console的MCP服务器，提供29种工具分析搜索数据和指标。 | [SAFE](https://agentskillshub.top/skill/Suganthan-Mohanadasan/Suganthans-GSC-MCP/) |
@@ -308,7 +309,7 @@
 | [duckduckdeploy/openseo](https://github.com/duckduckdeploy/openseo) | 86 | 开源版 Ahrefs 和 SEMrush | [SAFE](https://agentskillshub.top/skill/duckduckdeploy/openseo/) |
 | [Skobyn/dataforseo-mcp-server](https://github.com/Skobyn/dataforseo-mcp-server) | 83 | DataForSEO API 的全面 stdio MCP 服务器 | [SAFE](https://agentskillshub.top/skill/Skobyn/dataforseo-mcp-server/) |
 | [seyka-ai/yandex-tools-mcp](https://github.com/seyka-ai/yandex-tools-mcp) | 76 | Yandex MCP：Search、Wordstat、Webmaster、Metrika、Direct；Claude 等工具支持俄/CIS 关键词/SEO/P… | [SAFE](https://agentskillshub.top/skill/seyka-ai/yandex-tools-mcp/) |
-| [fenjo26/OpenGSC](https://github.com/fenjo26/OpenGSC) | 71 | 自托管Google Search Console仪表盘，支持排名跟踪、关键词研究、AI可见性审核和AI SEO内容套件，含94工具MCP服务器，无需订阅，使用… | [CAUTION](https://agentskillshub.top/skill/fenjo26/OpenGSC/) |
+| [fenjo26/OpenGSC](https://github.com/fenjo26/OpenGSC) | 72 | 自托管Google Search Console仪表盘，支持排名跟踪、关键词研究、AI可见性审核和AI SEO内容套件，含94工具MCP服务器，无需订阅，使用… | [CAUTION](https://agentskillshub.top/skill/fenjo26/OpenGSC/) |
 | [springvoiceswell/semrush-ai-tool](https://github.com/springvoiceswell/semrush-ai-tool) | 48 | Semrush SEO AI 分析工具 MCP 服务器和命令行，用于关键词研究、域名分析和反向链接分析 | [SAFE](https://agentskillshub.top/skill/springvoiceswell/semrush-ai-tool/) |
 | [Suganthan-Mohanadasan/Suganthans-BigQuery-MCP-Server](https://github.com/Suganthan-Mohanadasan/Suganthans-BigQuery-MCP-Server) | 45 | Claude 的 BigQuery MCP 服务器，支持自然语言查询和内置 GSC 批量导出数据的 SEO 分析工具 | [SAFE](https://agentskillshub.top/skill/Suganthan-Mohanadasan/Suganthans-BigQuery-MCP-Server/) |
 | [mrkooblu/semrush-mcp](https://github.com/mrkooblu/semrush-mcp) | 40 | MCP 服务器实现，提供访问 Semrush API 数据的工具。 | [SAFE](https://agentskillshub.top/skill/mrkooblu/semrush-mcp/) |
@@ -318,6 +319,7 @@
 | [acamolese/google-search-console-mcp](https://github.com/acamolese/google-search-console-mcp) | 13 | MCP 服务器，提供17个只读工具，涵盖性能查询、快速优化、CTR差距、流量诊断和索引，含英文或意大利文白标SEO审计。 | [SAFE](https://agentskillshub.top/skill/acamolese/google-search-console-mcp/) |
 | [itsjwill/seoctopus](https://github.com/itsjwill/seoctopus) | 13 | 8臂SEO智能，MCP服务器和CLI，含23个排名跟踪、分析和监控工具 | [SAFE](https://agentskillshub.top/skill/itsjwill/seoctopus/) |
 | [harlan-zw/gscdump](https://github.com/harlan-zw/gscdump) | 12 | 导出完整 Google Search Console 数据集，利用 agents 发现洞见并优化 SEO。 | [SAFE](https://agentskillshub.top/skill/harlan-zw/gscdump/) |
+| [Datafor-dev/datafor-mcp](https://github.com/Datafor-dev/datafor-mcp) | 11 | datafor.dev官方MCP服务，为AI agent返回干净网页数据：由已测代码提供固定JSON字段，适用于Claude、Cursor及任意MCP客户端。 | [SAFE](https://agentskillshub.top/skill/Datafor-dev/datafor-mcp/) |
 | [abdelkareemkobo/seo_otter](https://github.com/abdelkareemkobo/seo_otter) | 11 | 免费开源 SEO 工具与本地 MCP 服务器，用于 Google Search Console、Bing、AI Overviews 和网站审计 | [SAFE](https://agentskillshub.top/skill/abdelkareemkobo/seo_otter/) |
 | [benjaminard/s33k](https://github.com/benjaminard/s33k) | 8 | 基于MCP的开源自托管单用户SEO、AI搜索和分析套件，SerpBear分支。 | [SAFE](https://agentskillshub.top/skill/benjaminard/s33k/) |
 | [sudomichael/search-console-mcp](https://github.com/sudomichael/search-console-mcp) | 8 | 适用于Claude、Cursor及MCP客户端的Google Search Console，一次登录，30秒设置，无需Google Cloud项目，只读权限。 | [SAFE](https://agentskillshub.top/skill/sudomichael/search-console-mcp/) |
@@ -344,26 +346,26 @@
 | [zubair-trabzada/geo-seo-claude](https://github.com/zubair-trabzada/geo-seo-claude) | 12.5k | Claude Code 的 GEO-first SEO 技能，提供网站搜索优化、评分、爬虫分析、品牌权威、结构化数据和报告。 | [SAFE](https://agentskillshub.top/skill/zubair-trabzada/geo-seo-claude/) |
 | [Auriti-Labs/geo-optimizer-skill](https://github.com/Auriti-Labs/geo-optimizer-skill) | 1.5k | 开源AEO和GEO工具包，审计优化并跟踪ChatGPT等AI是否引用你的网站，支持CLI、Python、MCP、Astro。 | [SAFE](https://agentskillshub.top/skill/Auriti-Labs/geo-optimizer-skill/) |
 | [onvoyage-ai/gtm-engineer-skills](https://github.com/onvoyage-ai/gtm-engineer-skills) | 1.4k | 提升网站 AEO 和 GEO 评分的 Claude Code skill：16 项基础检查、6 个智能维度、框架适配修复 | [SAFE](https://agentskillshub.top/skill/onvoyage-ai/gtm-engineer-skills/) |
-| [yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | 964 | 一个持续更新的开源GEO内容和工作流Skill集合。 | [SAFE](https://agentskillshub.top/skill/yaojingang/yao-geo-skills/) |
-| [elmohq/elmo](https://github.com/elmohq/elmo) | 949 | 开源的AEO和GEO平台，跟踪ChatGPT等AI搜索中品牌提及和引用，MIT许可，自托管，指标可审计。 | [SAFE](https://agentskillshub.top/skill/elmohq/elmo/) |
-| [Fangx-AI/geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 605 | GEO医生：分析豆包、DeepSeek、ChatGPT、Claude未推荐原因，修改资料和内容并复查。开源中英双语GEO skill。 | [SAFE](https://agentskillshub.top/skill/Fangx-AI/geo-doctor/) |
-| [limelit-co/open](https://github.com/limelit-co/open) | 427 | 自托管AI可见性追踪，监测ChatGPT、Claude等提及和引用品牌情况。 | [SAFE](https://agentskillshub.top/skill/limelit-co/open/) |
+| [yaojingang/yao-geo-skills](https://github.com/yaojingang/yao-geo-skills) | 966 | 一个持续更新的开源GEO内容和工作流Skill集合。 | [SAFE](https://agentskillshub.top/skill/yaojingang/yao-geo-skills/) |
+| [elmohq/elmo](https://github.com/elmohq/elmo) | 953 | 开源的AEO和GEO平台，跟踪ChatGPT等AI搜索中品牌提及和引用，MIT许可，自托管，指标可审计。 | [SAFE](https://agentskillshub.top/skill/elmohq/elmo/) |
+| [Fangx-AI/geo-doctor](https://github.com/Fangx-AI/geo-doctor) | 502 | GEO医生：分析豆包、DeepSeek、ChatGPT、Claude未推荐原因，修改资料和内容并复查。开源中英双语GEO skill。 | [SAFE](https://agentskillshub.top/skill/Fangx-AI/geo-doctor/) |
+| [limelit-co/open](https://github.com/limelit-co/open) | 429 | 自托管AI可见性追踪，监测ChatGPT、Claude等提及和引用品牌情况。 | [SAFE](https://agentskillshub.top/skill/limelit-co/open/) |
 | [ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) | 403 | GetCito 开源的 AI 搜索优化、答案引擎优化和 AI 可见性跟踪工具。 | [SAFE](https://agentskillshub.top/skill/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool/) |
 | [addyosmani/agentic-seo](https://github.com/addyosmani/agentic-seo) | 365 | 智能体 SEO / 智能体引擎优化（AEO）工具 | [SAFE](https://agentskillshub.top/skill/addyosmani/agentic-seo/) |
-| [danishashko/geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) | 358 | 开源 AEO 工具，追踪 ChatGPT、Perplexity、Gemini、Google AI Mode 的品牌提及与引用；MCP+CLI，可自托管，MIT。 | [SAFE](https://agentskillshub.top/skill/danishashko/geo-aeo-tracker/) |
-| [ALLENLION35/geo-first-principles](https://github.com/ALLENLION35/geo-first-principles) | 303 | 面向企业负责人的开源 GEO 分析 Skill，判断适合性、价值及投入，提供场景和行动建议，支持 Agent Skills 格式。 | [SAFE](https://agentskillshub.top/skill/ALLENLION35/geo-first-principles/) |
+| [danishashko/geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker) | 361 | 开源 AEO 工具，追踪 ChatGPT、Perplexity、Gemini、Google AI Mode 的品牌提及与引用；MCP+CLI，可自托管，MIT。 | [SAFE](https://agentskillshub.top/skill/danishashko/geo-aeo-tracker/) |
+| [ALLENLION35/geo-first-principles](https://github.com/ALLENLION35/geo-first-principles) | 304 | 面向企业负责人的开源 GEO 分析 Skill，判断适合性、价值及投入，提供场景和行动建议，支持 Agent Skills 格式。 | [SAFE](https://agentskillshub.top/skill/ALLENLION35/geo-first-principles/) |
 | [ansvisor/ansvisor](https://github.com/ansvisor/ansvisor) | 284 | 开源AI搜索智能平台，跟踪分析ChatGPT、Claude等AI的可见性、引用、提示和内容机会。 | [SAFE](https://agentskillshub.top/skill/ansvisor/ansvisor/) |
 | [liangdabiao/GEO-Content-Optimizer-Skill](https://github.com/liangdabiao/GEO-Content-Optimizer-Skill) | 256 | GEO 是针对 AI 搜索引擎的内容优化方法，提供3个 Agent Skill 覆盖全流程。 | [SAFE](https://agentskillshub.top/skill/liangdabiao/GEO-Content-Optimizer-Skill/) |
 | [cxcscmu/AutoGEO](https://github.com/cxcscmu/AutoGEO) | 243 | AutoGEO：自动学习生成引擎偏好并重写网页内容的优化框架。 | [SAFE](https://agentskillshub.top/skill/cxcscmu/AutoGEO/) |
 | [Canonry/canonry](https://github.com/Canonry/canonry) | 236 | 以 Agent 为核心的 AI SEO (AEO/GEO) 运营平台 | [SAFE](https://agentskillshub.top/skill/Canonry/canonry/) |
 | [mverab/eGEOagents](https://github.com/mverab/eGEOagents) | 224 | 开源生成引擎优化和答案引擎优化工具，提升内容在ChatGPT等中的排名，支持CLI、Claude Code和MCP。 | [SAFE](https://agentskillshub.top/skill/mverab/eGEOagents/) |
-| [AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade) | 213 | 无需为 AEO / GEO 支付高额费用，Profound、Peec AI 和 Jam 的开源替代方案，了解 AI 向买家推荐了哪些品牌。 | [SAFE](https://agentskillshub.top/skill/AlexjComeau/marmalade/) |
+| [AlexjComeau/marmalade](https://github.com/AlexjComeau/marmalade) | 212 | 无需为 AEO / GEO 支付高额费用，Profound、Peec AI 和 Jam 的开源替代方案，了解 AI 向买家推荐了哪些品牌。 | [SAFE](https://agentskillshub.top/skill/AlexjComeau/marmalade/) |
 | [Infrasity-Labs/dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) | 212 | 面向 GEO、AI 可发现性和开发者 GTM 流程的开源 Claude skills，帮助文档被 AI 系统发现、解析和引用。 | [SAFE](https://agentskillshub.top/skill/Infrasity-Labs/dev-gtm-claude-skills/) |
 | [Houseofmvps/claude-rank](https://github.com/Houseofmvps/claude-rank) | 151 | Claude Code 插件，分析网站无法被 AI 引用的原因并自动修复发现文件，包含 10 个扫描器和 170 多条规则。 | [SAFE](https://agentskillshub.top/skill/Houseofmvps/claude-rank/) |
 | [OranAi-Ltd/orangeo-ai-visibility-skill](https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill) | 146 | 开源GEO/AEO技能，检查robots.txt、llms.txt、schema、引用信号、竞争差距和买家提示 | [SAFE](https://agentskillshub.top/skill/OranAi-Ltd/orangeo-ai-visibility-skill/) |
 | [HeiGeAi/HeiGe-GEO-SEO](https://github.com/HeiGeAi/HeiGe-GEO-SEO) | 120 | 中国 GEO+SEO 内容优化：提升被豆包等模型引用，兼容 Claude Code/Codex/OpenClaw/Hermes，零依赖、MIT | [SAFE](https://agentskillshub.top/skill/HeiGeAi/HeiGe-GEO-SEO/) |
 | [alexpospekhov/searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) | 116 | Searchstack 是开源的 AEO/GEO/SEO 技术栈，支持从 CLI 监控 Google、AI Overviews、ChatGPT、Perplex… | [SAFE](https://agentskillshub.top/skill/alexpospekhov/searchstack-aeo/) |
-| [AI2HU/gego](https://github.com/AI2HU/gego) | 113 | 为您的品牌优化生成引擎，跟踪所有大型语言模型中的GEO数据 | [SAFE](https://agentskillshub.top/skill/AI2HU/gego/) |
+| [AI2HU/gego](https://github.com/AI2HU/gego) | 112 | 为您的品牌优化生成引擎，跟踪所有大型语言模型中的GEO数据 | [SAFE](https://agentskillshub.top/skill/AI2HU/gego/) |
 | [geo-team-red/geo-optimizer](https://github.com/geo-team-red/geo-optimizer) | 102 | Go 语言的可插拔 GEO 框架，内置常用策略，支持自定义策略注册 | [SAFE](https://agentskillshub.top/skill/geo-team-red/geo-optimizer/) |
 | [soyenriquerocha/claude-seo-ai](https://github.com/soyenriquerocha/claude-seo-ai) | 93 | 适用于 Claude Code 的 SEO 与 AI 搜索（GEO/AEO）优化工具包，提供双评分审计与可选修复，专为 2026-2027 构建。 | [SAFE](https://agentskillshub.top/skill/soyenriquerocha/claude-seo-ai/) |
 | [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | 86 | 免费Claude Code插件，支持SEO、AEO和GEO，审计网站、优化内容、生成schema并跟踪多平台AI可见性。 | [SAFE](https://agentskillshub.top/skill/akii-technologies-ltd/akii-seo-ai-search-optimizer/) |
@@ -373,22 +375,22 @@
 | [chaitanyya/lookout](https://github.com/chaitanyya/lookout) | 57 | 跟踪、分析并改进大型语言模型的输出内容 | [SAFE](https://agentskillshub.top/skill/chaitanyya/lookout/) |
 | [itsryanarmani/usegeoaeo](https://github.com/itsryanarmani/usegeoaeo) | 46 | 为网站进行 0–100 分评分，并为希望被 AI 引用的网站所有者生成 GEO/AEO 文件。 | [SAFE](https://agentskillshub.top/skill/itsryanarmani/usegeoaeo/) |
 | [seo-skills/geo-audit-skill](https://github.com/seo-skills/geo-audit-skill) | 45 | 用于AI搜索的确定性GEO审计，Python命令行工具和Claude Code技能评分AI引擎阅读引用网站的能力。 | [SAFE](https://agentskillshub.top/skill/seo-skills/geo-audit-skill/) |
-| [jianruntech/geo-score](https://github.com/jianruntech/geo-score) | 38 | AI 引擎是否引用你的网站？提供 0–100 准备度评分、提问和每周引用跟踪，支持 OpenAI、Perplexity、Gemini、Anthropic 和… | [SAFE](https://agentskillshub.top/skill/jianruntech/geo-score/) |
-| [codextde/autoseo](https://github.com/codextde/autoseo) | 33 | 开源AI SEO与GEO平台，支持ChatGPT、Perplexity、Gemini、Claude和Google AI品牌监测、关键词研究、排名跟踪、网站审计… | [SAFE](https://agentskillshub.top/skill/codextde/autoseo/) |
+| [jianruntech/geo-score](https://github.com/jianruntech/geo-score) | 39 | AI 引擎是否引用你的网站？提供 0–100 准备度评分、提问和每周引用跟踪，支持 OpenAI、Perplexity、Gemini、Anthropic 和… | [SAFE](https://agentskillshub.top/skill/jianruntech/geo-score/) |
+| [codextde/autoseo](https://github.com/codextde/autoseo) | 34 | 开源AI SEO与GEO平台，支持ChatGPT、Perplexity、Gemini、Claude和Google AI品牌监测、关键词研究、排名跟踪、网站审计… | [SAFE](https://agentskillshub.top/skill/codextde/autoseo/) |
 | [ForkPoint/agent-lighthouse](https://github.com/ForkPoint/agent-lighthouse) | 32 | 针对 AI 代理、LLM 爬虫、MCP 客户端和智能网络的 Lighthouse 风格审计。 | [SAFE](https://agentskillshub.top/skill/ForkPoint/agent-lighthouse/) |
+| [cooleryu/opengeo](https://github.com/cooleryu/opengeo) | 25 | 面向Claude Code等工具的AI SEO与GEO skill，免API key抓取ChatGPT和Google AI回答，对比竞品并生成修复。 | [SAFE](https://agentskillshub.top/skill/cooleryu/opengeo/) |
 | [followanton/sleepwalker](https://github.com/followanton/sleepwalker) | 25 | 使用 Sleepwalker 访问 AI 可见性数据和内容智能洞察，通过 MCP、API、CLI 和 Sleepwalker 应用提供。 | [SAFE](https://agentskillshub.top/skill/followanton/sleepwalker/) |
-| [cooleryu/opengeo](https://github.com/cooleryu/opengeo) | 24 | 面向Claude Code等工具的AI SEO与GEO skill，免API key抓取ChatGPT和Google AI回答，对比竞品并生成修复。 | [SAFE](https://agentskillshub.top/skill/cooleryu/opengeo/) |
 | [craftsail/craftsail-growth](https://github.com/craftsail/craftsail-growth) | 22 | 自托管的GEO与AI SEO仪表盘，跟踪ChatGPT等提及品牌，比较声量，审核网站并提供行动方案。 | [CAUTION](https://agentskillshub.top/skill/craftsail/craftsail-growth/) |
 | [ilang-ai/agent-ready-geo](https://github.com/ilang-ai/agent-ready-geo) | 17 | Is your site agent-ready? Agent Ready GEO is an agent skill that takes your website to 100/100 on isitagentready.com (Level 5, Agent-Native): llms.tx… | [SAFE](https://agentskillshub.top/skill/ilang-ai/agent-ready-geo/) |
 | [bemoshiur/OmniRank](https://github.com/bemoshiur/OmniRank) | 14 | OmniRank 是运行在仓库内的 SEO/AEO/GEO 审计工具，定位问题源文件并显示修复差异，生成 llms.txt 和 facts.json，支持 C… | [SAFE](https://agentskillshub.top/skill/bemoshiur/OmniRank/) |
+| [Advance-Labs/aeo-toolkit](https://github.com/Advance-Labs/aeo-toolkit) | 13 | 十款 AEO/技术SEO/AI可见性工具：TypeScript 单体仓库（抓取→解析→评分引擎、MCP servers、content agents） | [SAFE](https://agentskillshub.top/skill/Advance-Labs/aeo-toolkit/) |
 | [Pautthead/seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) | 13 | 面向 AI coding agent 的循证 SEO 和 AEO skill。默认无需密钥；每条评分规则均可追溯至有日期的来源。 | [SAFE](https://agentskillshub.top/skill/Pautthead/seo-aeo-agent-skills/) |
 | [bytefer/geo-seo-codex](https://github.com/bytefer/geo-seo-codex) | 13 | Codex 的 GEO-first SEO 工具包，支持网站 AI 搜索可见性审计和报告生成。 | [SAFE](https://agentskillshub.top/skill/bytefer/geo-seo-codex/) |
-| [Advance-Labs/aeo-toolkit](https://github.com/Advance-Labs/aeo-toolkit) | 12 | 十款 AEO/技术SEO/AI可见性工具：TypeScript 单体仓库（抓取→解析→评分引擎、MCP servers、content agents） | [SAFE](https://agentskillshub.top/skill/Advance-Labs/aeo-toolkit/) |
 | [Mellowing-Potato/yanji-geo-saas](https://github.com/Mellowing-Potato/yanji-geo-saas) | 12 | 言及 Yanji GEO-SaaS：开源自托管GEO工作台，免Docker/Docker、BYOK、多项目隔离、11个skill、RAG及多引擎AI可见度监测。 | [SAFE](https://agentskillshub.top/skill/Mellowing-Potato/yanji-geo-saas/) |
 | [open-aeo/open-aeo](https://github.com/open-aeo/open-aeo) | 12 | 自托管 AEO 引用监控 MCP 服务器，追踪域名是否被 Perplexity 引用，可在 Claude Desktop 中运行。 | [SAFE](https://agentskillshub.top/skill/open-aeo/open-aeo/) |
 | [koihq/koi](https://github.com/koihq/koi) | 11 | Profound 和 Peec AI 的开源替代方案。 | [SAFE](https://agentskillshub.top/skill/koihq/koi/) |
+| [rob1-alt/refine-seo-geo](https://github.com/rob1-alt/refine-seo-geo) | 11 | Claude Code skill：适用于品牌的 SEO + GEO（生成式引擎优化）全流程指南，覆盖 Google 及 ChatGPT、Claude、Gem… | [SAFE](https://agentskillshub.top/skill/rob1-alt/refine-seo-geo/) |
 | [petar-nauka/ai-visibility-skill](https://github.com/petar-nauka/ai-visibility-skill) | 10 | 测量 ChatGPT、Claude、Gemini 和 Perplexity 是否推荐你的品牌，并修复原因。免费 Agent Skill，无需账号和数据库，仅用… | [SAFE](https://agentskillshub.top/skill/petar-nauka/ai-visibility-skill/) |
-| [rob1-alt/refine-seo-geo](https://github.com/rob1-alt/refine-seo-geo) | 10 | Claude Code skill：适用于品牌的 SEO + GEO（生成式引擎优化）全流程指南，覆盖 Google 及 ChatGPT、Claude、Gem… | [SAFE](https://agentskillshub.top/skill/rob1-alt/refine-seo-geo/) |
 | [Ghanyte/geo-seo-audit](https://github.com/Ghanyte/geo-seo-audit) | 9 | 基于证据的Claude Code GEO审计工具包，支持多模型可见性、JSON-LD验证和RRF测量，无付费API，仅审计。 | [SAFE](https://agentskillshub.top/skill/Ghanyte/geo-seo-audit/) |
 | [Manavarya09/citelens](https://github.com/Manavarya09/citelens) | 9 | 开源自托管的SEO和GEO工具，跟踪Google排名及ChatGPT、Claude等引用情况并提供修正方案。 | [SAFE](https://agentskillshub.top/skill/Manavarya09/citelens/) |
 | [Canonry/agent-readiness](https://github.com/Canonry/agent-readiness) | 8 | Agent 就绪性审计库和工具 | [SAFE](https://agentskillshub.top/skill/Canonry/agent-readiness/) |
@@ -453,7 +455,7 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [flaqai/backlink_skills](https://github.com/flaqai/backlink_skills) | 968 | 提交网址到免费网站的技能，帮助网站获取更多流量和反向链接。 | [SAFE](https://agentskillshub.top/skill/flaqai/backlink_skills/) |
+| [flaqai/backlink_skills](https://github.com/flaqai/backlink_skills) | 971 | 提交网址到免费网站的技能，帮助网站获取更多流量和反向链接。 | [SAFE](https://agentskillshub.top/skill/flaqai/backlink_skills/) |
 | [s87343472/backlink-pilot](https://github.com/s87343472/backlink-pilot) | 459 | 独立开发者自动提交产品到目录网站、精选列表和搜索引擎的工具集 | [SAFE](https://agentskillshub.top/skill/s87343472/backlink-pilot/) |
 | [Bomx/qwoted-seo-backlinks-skill](https://github.com/Bomx/qwoted-seo-backlinks-skill) | 171 | Claude Code skill：通过AI代理在Qwoted寻找PR和反向链接机会，构建带来源的统计页面并向记者推介。 | [SAFE](https://agentskillshub.top/skill/Bomx/qwoted-seo-backlinks-skill/) |
 | [chenchaoge/seo-ai-link](https://github.com/chenchaoge/seo-ai-link) | 81 | seo-ai-link：独立站外链 Skill，含竞品挖掘、外链库、AI发布、收录回访和报表 | [SAFE](https://agentskillshub.top/skill/chenchaoge/seo-ai-link/) |
@@ -474,8 +476,8 @@
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68.0k | Claude Code 和 AI agents 的营销 skills，涵盖 CRO、文案、SEO、分析和增长工程。 | [SAFE](https://agentskillshub.top/skill/coreyhaines31/marketingskills/) |
-| [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 10.1k | Claude 营销 skill：49 个，支持 Claude Code、claude.ai，涵盖 Google Ads、Meta Ads、SEO、AI vis… | [SAFE](https://agentskillshub.top/skill/Ryze-AI-Adgent/marketing-engineering-skills/) |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 68.2k | Claude Code 和 AI agents 的营销 skills，涵盖 CRO、文案、SEO、分析和增长工程。 | [SAFE](https://agentskillshub.top/skill/coreyhaines31/marketingskills/) |
+| [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 10.2k | Claude 营销 skill：49 个，支持 Claude Code、claude.ai，涵盖 Google Ads、Meta Ads、SEO、AI vis… | [SAFE](https://agentskillshub.top/skill/Ryze-AI-Adgent/marketing-engineering-skills/) |
 | [nowork-studio/notfair-plugin](https://github.com/nowork-studio/notfair-plugin) | 4.4k | 开源的SEO、GEO和营销技能，供AI agent使用。 | [SAFE](https://agentskillshub.top/skill/nowork-studio/notfair-plugin/) |
 | [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 3.3k | 作为AI营销人员的120项技能，涵盖7个领域和8个审核环节。 | [SAFE](https://agentskillshub.top/skill/aaron-he-zhu/aaron-marketing-skills/) |
 | [zubair-trabzada/ai-marketing-claude](https://github.com/zubair-trabzada/ai-marketing-claude) | 3.1k | Claude Code 营销套件：15 个营销 skill，配合并行 subagent，支持网站审计、文案、邮件序列、广告、内容日历、竞品情报和客户 PDF… | [SAFE](https://agentskillshub.top/skill/zubair-trabzada/ai-marketing-claude/) |
@@ -488,19 +490,19 @@
 | [LeoYeAI/openclaw-marketing-skills](https://github.com/LeoYeAI/openclaw-marketing-skills) | 1.1k | 33 个经过实战检验的 OpenClaw 代理营销技能，由 MyClaw.ai 提供支持 | [SAFE](https://agentskillshub.top/skill/LeoYeAI/openclaw-marketing-skills/) |
 | [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | 1.0k | 开源AI营销操作系统，支持策略、SEO、AEO/GEO、付费媒体、内容、CRM和分析，基于品牌背景、人类审核和可验证输出。 | [SAFE](https://agentskillshub.top/skill/indranilbanerjee/digital-marketing-pro/) |
 | [OpenClaudia/openclaudia-skills](https://github.com/OpenClaudia/openclaudia-skills) | 779 | 77 个开源营销 skill，适用于 Claude Code、Codex 和其他 AI 编程 agent，涵盖 SEO、内容、邮件、广告、分析和增长。 | [SAFE](https://agentskillshub.top/skill/OpenClaudia/openclaudia-skills/) |
-| [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory) | 729 | 为讨厌营销的创始人打造的 AI Agent 技能 | [SAFE](https://agentskillshub.top/skill/Varnan-Tech/opendirectory/) |
+| [Varnan-Tech/opendirectory](https://github.com/Varnan-Tech/opendirectory) | 730 | 为讨厌营销的创始人打造的 AI Agent 技能 | [SAFE](https://agentskillshub.top/skill/Varnan-Tech/opendirectory/) |
 | [unifapi-agent/agents](https://github.com/unifapi-agent/agents) | 640 | 开源营销代理，支持Claude、ChatGPT、Codex等，提供SEO审核、本地SEO、KOL定价、社交监听和竞争情报。 | [SAFE](https://agentskillshub.top/skill/unifapi-agent/agents/) |
-| [Pluviobyte/saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) | 593 | SaaS：新词找站外链目录抖音评论skill社媒分析；Grok Bot Muse Dot Hermes OpenClaw Claude Code Codex | [SAFE](https://agentskillshub.top/skill/Pluviobyte/saas-growth-agents/) |
-| [dgtldept/claude-marketing](https://github.com/dgtldept/claude-marketing) | 273 | 57个开源Claude Code营销skill，提供广告、GA4、Shopify、SEO等评分审计，兼容Cursor、Copilot、Gemini CLI。 | [SAFE](https://agentskillshub.top/skill/dgtldept/claude-marketing/) |
-| [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills) | 226 | 基于实证的 AI skills，用于研究、内容、SEO/GEO 和增长，提供双语指南、完整实操示例和按任务安装。 | [SAFE](https://agentskillshub.top/skill/Gingiris-1031/gingiris-skills/) |
-| [davidpc007/openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) | 187 | openclaw 提供涵盖CRO、文案、SEO、付费广告、增长和GTM的38个agent技能 | [SAFE](https://agentskillshub.top/skill/davidpc007/openclaw-marketing-skills/) |
-| [marcosmodly/marketing-skill](https://github.com/marcosmodly/marketing-skill) | 172 | Claude Code 插件含12个营销技能，支持竞品调研、内容日历、SEO简报、广告文案、冷启动、短视频包和社区发布，支持通过 webhook 或平台 AP… | [SAFE](https://agentskillshub.top/skill/marcosmodly/marketing-skill/) |
-| [kursku/skills](https://github.com/kursku/skills) | 170 | 包含2300多个Claude AI技能，涵盖市场营销、销售、SEO和开发等领域 | [SAFE](https://agentskillshub.top/skill/kursku/skills/) |
+| [Pluviobyte/saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) | 595 | SaaS：新词找站外链目录抖音评论skill社媒分析；Grok Bot Muse Dot Hermes OpenClaw Claude Code Codex | [SAFE](https://agentskillshub.top/skill/Pluviobyte/saas-growth-agents/) |
+| [dgtldept/claude-marketing](https://github.com/dgtldept/claude-marketing) | 274 | 57个开源Claude Code营销skill，提供广告、GA4、Shopify、SEO等评分审计，兼容Cursor、Copilot、Gemini CLI。 | [SAFE](https://agentskillshub.top/skill/dgtldept/claude-marketing/) |
+| [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills) | 238 | 基于实证的 AI skills，用于研究、内容、SEO/GEO 和增长，提供双语指南、完整实操示例和按任务安装。 | [SAFE](https://agentskillshub.top/skill/Gingiris-1031/gingiris-skills/) |
+| [davidpc007/openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) | 188 | openclaw 提供涵盖CRO、文案、SEO、付费广告、增长和GTM的38个agent技能 | [SAFE](https://agentskillshub.top/skill/davidpc007/openclaw-marketing-skills/) |
+| [marcosmodly/marketing-skill](https://github.com/marcosmodly/marketing-skill) | 173 | Claude Code 插件含12个营销技能，支持竞品调研、内容日历、SEO简报、广告文案、冷启动、短视频包和社区发布，支持通过 webhook 或平台 AP… | [SAFE](https://agentskillshub.top/skill/marcosmodly/marketing-skill/) |
+| [kursku/skills](https://github.com/kursku/skills) | 171 | 包含2300多个Claude AI技能，涵盖市场营销、销售、SEO和开发等领域 | [SAFE](https://agentskillshub.top/skill/kursku/skills/) |
 | [hyperfx-ai/marketing-skills](https://github.com/hyperfx-ai/marketing-skills) | 145 | AI 代理的营销技能，包括付费广告、社交媒体、SEO、竞品调研、创意生成、邮件和分析，由 Hyper MCP 提供支持。 | [SAFE](https://agentskillshub.top/skill/hyperfx-ai/marketing-skills/) |
 | [JasonColapietro/suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) | 123 | 面向SEO、AI搜索可见性、转化文案、营销策略和业务运营的开源AI skill；提供Claude Code和Codex可复用工作流，以及代码审查、应用交付和创… | [SAFE](https://agentskillshub.top/skill/JasonColapietro/suede-creator-skills/) |
-| [cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) | 121 | Claude Code 的营销 skills：SEO 审计与实施、广告分析和优化。免费 skills 无需账号；$9/月获取实时 Search Console… | [SAFE](https://agentskillshub.top/skill/cognyai/claude-code-marketing-skills/) |
+| [cognyai/claude-code-marketing-skills](https://github.com/cognyai/claude-code-marketing-skills) | 122 | Claude Code 的营销 skills：SEO 审计与实施、广告分析和优化。免费 skills 无需账号；$9/月获取实时 Search Console… | [SAFE](https://agentskillshub.top/skill/cognyai/claude-code-marketing-skills/) |
 | [adityaarsharma/youtube-marketing-skills](https://github.com/adityaarsharma/youtube-marketing-skills) | 108 | 开源的 YouTube 增长工具包：21 个 AI 命令，不绑定特定 agent | [SAFE](https://agentskillshub.top/skill/adityaarsharma/youtube-marketing-skills/) |
-| [LeadMagic/gtm-skills](https://github.com/LeadMagic/gtm-skills) | 100 | GTM agent 技能，适用于 Claude Code、Codex 和 GitHub Copilot：销售、营销、SEO、RevOps、客户研究手册及模板 | [SAFE](https://agentskillshub.top/skill/LeadMagic/gtm-skills/) |
+| [LeadMagic/gtm-skills](https://github.com/LeadMagic/gtm-skills) | 103 | GTM agent 技能，适用于 Claude Code、Codex 和 GitHub Copilot：销售、营销、SEO、RevOps、客户研究手册及模板 | [SAFE](https://agentskillshub.top/skill/LeadMagic/gtm-skills/) |
 | [ScaleBrick/founder-marketing-skills](https://github.com/ScaleBrick/founder-marketing-skills) | 97 | 开源营销技能，包含关键词研究、增长策略、社交搜索审计和竞争分析。 | [SAFE](https://agentskillshub.top/skill/ScaleBrick/founder-marketing-skills/) |
 | [superamped/ai-marketing-skills](https://github.com/superamped/ai-marketing-skills) | 77 | 面向 Claude Code、Cursor、Codex 等 coding agent 的开源 AI 营销 skills，支持 SEO、文案、竞品调研、广告活动… | [SAFE](https://agentskillshub.top/skill/superamped/ai-marketing-skills/) |
 | [cgallic/kai-cmo-harness](https://github.com/cgallic/kai-cmo-harness) | 72 | Claude Code 和 Codex 的开源营销工具，提供 SEO、内容、邮件、广告、发布、CRO 和 AI 搜索可见性 skills，由 Talk To… | [SAFE](https://agentskillshub.top/skill/cgallic/kai-cmo-harness/) |
@@ -508,7 +510,7 @@
 | [shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents) | 56 | Claude Code 的 AI 营销代理，涵盖 90 个代理和 19 个技能，支持 SEO、内容运营、付费媒体、社交监听、邮件、产品驱动增长、创始人主导市场… | [SAFE](https://agentskillshub.top/skill/shalintripathi/saas-marketing-agents/) |
 | [smithjohn78390/smith--skills](https://github.com/smithjohn78390/smith--skills) | 53 | Claude Code和Codex技能：内容创作、客服、市场调研、SEO、Agent工作流、Grok X实时抓取与评审工具 | [SAFE](https://agentskillshub.top/skill/smithjohn78390/smith--skills/) |
 | [rediumvex/ai-marketing-claude](https://github.com/rediumvex/ai-marketing-claude) | 40 | Claude Code 的营销运营工具包，包含 12 个技能、5 个子代理和 Python 脚本，用于审计、CRO、SEO、文案、邮件、广告和客户报告。 | [SAFE](https://agentskillshub.top/skill/rediumvex/ai-marketing-claude/) |
-| [rdoser13/free-claude-skills](https://github.com/rdoser13/free-claude-skills) | 37 | Claude Code 的 15 个 Claude 营销 skill：SEO、关键词研究、CRO、内容策略、落地页、短视频和反低质内容质量门槛。 | [SAFE](https://agentskillshub.top/skill/rdoser13/free-claude-skills/) |
+| [rdoser13/free-claude-skills](https://github.com/rdoser13/free-claude-skills) | 38 | Claude Code 的 15 个 Claude 营销 skill：SEO、关键词研究、CRO、内容策略、落地页、短视频和反低质内容质量门槛。 | [SAFE](https://agentskillshub.top/skill/rdoser13/free-claude-skills/) |
 | [Gingiris/gingiris-skills](https://github.com/Gingiris/gingiris-skills) | 24 | Gingiris Growth Skills for Claude Code 包含 SEO/GEO 巡查、Jekyll 博客发布和 Product Hunt… | [SAFE](https://agentskillshub.top/skill/Gingiris/gingiris-skills/) |
 | [ekinciio/saas-growth-marketing-skills](https://github.com/ekinciio/saas-growth-marketing-skills) | 18 | Claude Code 技能合集，涵盖 ASO、GEO/SEO、CRO、PLG 漏斗、留存、定价、竞争情报等15项技能。 | [SAFE](https://agentskillshub.top/skill/ekinciio/saas-growth-marketing-skills/) |
 | [BeatAPI/BeatCMO](https://github.com/BeatAPI/BeatCMO) | 17 | 面向SaaS、AI产品与全球网站的开源AI CMO skills：证据优先增长诊断、SEE→BET→SHIP→LEARN闭环及32个BeatAPI多模态创意模型 | [SAFE](https://agentskillshub.top/skill/BeatAPI/BeatCMO/) |
@@ -539,4 +541,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-23。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-24。
