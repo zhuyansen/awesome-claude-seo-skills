@@ -169,6 +169,16 @@
   "file": "abdelkareemkobo__seo_otter.jpg",
   "still": "abdelkareemkobo__seo_otter.jpg"
  },
+ "abhijeeth12/igotchu": {
+  "repo": "abhijeeth12/igotchu",
+  "url": "https://raw.githubusercontent.com/abhijeeth12/igotchu/HEAD/assets/igotchu-meme.jpg",
+  "alt": "I got you bro",
+  "score": 0.0,
+  "type": "image/jpeg",
+  "bytes": 15249,
+  "file": "abhijeeth12__igotchu.jpg",
+  "still": "abhijeeth12__igotchu.jpg"
+ },
  "avalonreset/legends-dataforseo": {
   "repo": "avalonreset/legends-dataforseo",
   "url": "https://raw.githubusercontent.com/avalonreset/legends-dataforseo/HEAD/assets/banner.webp",
@@ -349,6 +359,16 @@
   "file": "omerbatutandogan__seekwide.jpg",
   "still": "omerbatutandogan__seekwide.jpg"
  },
+ "onlineopti/seo-skills-ai": {
+  "repo": "onlineopti/seo-skills-ai",
+  "url": "https://raw.githubusercontent.com/onlineopti/seo-skills-ai/HEAD/assets/screenshots/ai-seo-skills-for-new-sites-on-google.png",
+  "alt": "Brand New Sites Google Performance",
+  "score": -0.4,
+  "type": "image/png",
+  "bytes": 176156,
+  "file": "onlineopti__seo-skills-ai.jpg",
+  "still": "onlineopti__seo-skills-ai.jpg"
+ },
  "sayiyla/sayiyla-seo-ajan": {
   "repo": "sayiyla/sayiyla-seo-ajan",
   "url": "https://raw.githubusercontent.com/sayiyla/sayiyla-seo-ajan/HEAD/docs/gorseller/metrikler.png",
@@ -418,5 +438,15 @@
   "bytes": 270351,
   "file": "wojcikdominik__openspider.jpg",
   "still": "wojcikdominik__openspider.jpg"
+ },
+ "zaynstackdev/seo-crew": {
+  "repo": "zaynstackdev/seo-crew",
+  "url": "https://raw.githubusercontent.com/zaynstackdev/seo-crew/HEAD/media/asks.jpg",
+  "alt": "An orange box asks: The site is hidden from Google. Open it to search?",
+  "score": -0.2,
+  "type": "image/jpeg",
+  "bytes": 174572,
+  "file": "zaynstackdev__seo-crew.jpg",
+  "still": "zaynstackdev__seo-crew.jpg"
  }
 }

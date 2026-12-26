@@ -7,6 +7,7 @@ authors and stay under the license of the project they come from. To have one re
 | File | Project | License | Original |
 |---|---|---|---|
 | `abdelkareemkobo__seo_otter.jpg` | [abdelkareemkobo/seo_otter](https://github.com/abdelkareemkobo/seo_otter) | Apache-2.0 | [source](https://raw.githubusercontent.com/abdelkareemkobo/seo_otter/HEAD/docs/assets/hero-banner.png) |
+| `abhijeeth12__igotchu.jpg` | [abhijeeth12/igotchu](https://github.com/abhijeeth12/igotchu) | MIT | [source](https://raw.githubusercontent.com/abhijeeth12/igotchu/HEAD/assets/igotchu-meme.jpg) |
 | `Advance-Labs__aeo-toolkit.jpg` | [Advance-Labs/aeo-toolkit](https://github.com/Advance-Labs/aeo-toolkit) | Apache-2.0 | [source](https://raw.githubusercontent.com/Advance-Labs/aeo-toolkit/HEAD/brand/aeo-toolkit-mark-256.png) |
 | `AgriciDaniel__dataforseo-agent.jpg` | [AgriciDaniel/dataforseo-agent](https://github.com/AgriciDaniel/dataforseo-agent) | MIT | [source](https://raw.githubusercontent.com/AgriciDaniel/dataforseo-agent/HEAD/docs/screenshots/serp.png) |
 | `AgriciDaniel__jev-seo.jpg` | [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) | MIT | [source](https://raw.githubusercontent.com/AgriciDaniel/jev-seo/HEAD/docs/assets/preview-jev.jpg) |
@@ -39,6 +40,7 @@ authors and stay under the license of the project they come from. To have one re
 | `NicoSKOOL__ai-ranking-scroll-seo.jpg` | [NicoSKOOL/ai-ranking-scroll-seo](https://github.com/NicoSKOOL/ai-ranking-scroll-seo) | MIT | [source](https://raw.githubusercontent.com/NicoSKOOL/ai-ranking-scroll-seo/HEAD/media/arkansas-flight.webp) |
 | `NicoSKOOL__rea-seo.jpg` | [NicoSKOOL/rea-seo](https://github.com/NicoSKOOL/rea-seo) | MIT | [source](https://raw.githubusercontent.com/NicoSKOOL/rea-seo/HEAD/docs/report.jpg) |
 | `omerbatutandogan__seekwide.jpg` | [omerbatutandogan/seekwide](https://github.com/omerbatutandogan/seekwide) | MIT | [source](https://raw.githubusercontent.com/omerbatutandogan/seekwide/HEAD/docs/images/report-overview.png) |
+| `onlineopti__seo-skills-ai.jpg` | [onlineopti/seo-skills-ai](https://github.com/onlineopti/seo-skills-ai) | MIT | [source](https://raw.githubusercontent.com/onlineopti/seo-skills-ai/HEAD/assets/screenshots/ai-seo-skills-for-new-sites-on-google.png) |
 | `Ryze-AI-Adgent__ads-seo-cursor-plugin.gif` | [Ryze-AI-Adgent/ads-seo-cursor-plugin](https://github.com/Ryze-AI-Adgent/ads-seo-cursor-plugin) | MIT | [source](https://raw.githubusercontent.com/Ryze-AI-Adgent/ads-seo-cursor-plugin/HEAD/assets/features/skill-and-ryze.gif) |
 | `sayiyla__sayiyla-seo-ajan.jpg` | [sayiyla/sayiyla-seo-ajan](https://github.com/sayiyla/sayiyla-seo-ajan) | MIT | [source](https://raw.githubusercontent.com/sayiyla/sayiyla-seo-ajan/HEAD/docs/gorseller/metrikler.png) |
 | `shaul1991__search-visibility.jpg` | [shaul1991/search-visibility](https://github.com/shaul1991/search-visibility) | MIT | [source](https://raw.githubusercontent.com/shaul1991/search-visibility/HEAD/docs/assets/report-en.png) |
@@ -48,3 +50,4 @@ authors and stay under the license of the project they come from. To have one re
 | `vamsireddy4__search-os.jpg` | [vamsireddy4/search-os](https://github.com/vamsireddy4/search-os) | MIT | [source](https://raw.githubusercontent.com/vamsireddy4/search-os/HEAD/assets/demo-files.png) |
 | `wojcikdominik__openspider.jpg` | [wojcikdominik/openspider](https://github.com/wojcikdominik/openspider) | Apache-2.0 | [source](https://raw.githubusercontent.com/wojcikdominik/openspider/HEAD/assets/screenshots/urls-light.jpg) |
 | `XuHo-IT__Content-Agent-Kit.jpg` | [XuHo-IT/Content-Agent-Kit](https://github.com/XuHo-IT/Content-Agent-Kit) | MIT | [source](https://raw.githubusercontent.com/XuHo-IT/Content-Agent-Kit/HEAD/examples/gallery/gallery-opus.jpg) |
+| `zaynstackdev__seo-crew.jpg` | [zaynstackdev/seo-crew](https://github.com/zaynstackdev/seo-crew) | MIT | [source](https://raw.githubusercontent.com/zaynstackdev/seo-crew/HEAD/media/asks.jpg) |
