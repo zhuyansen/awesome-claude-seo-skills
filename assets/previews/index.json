@@ -29,6 +29,16 @@
   "file": "AgriciDaniel__jev-seo.jpg",
   "still": "AgriciDaniel__jev-seo.jpg"
  },
+ "Albert-Weasker/niubigeo": {
+  "repo": "Albert-Weasker/niubigeo",
+  "url": "https://raw.githubusercontent.com/Albert-Weasker/niubigeo/HEAD/docs/assets/niubigeo-cli-demo.gif",
+  "alt": "NiubiGEO CLI live diagnosis on posthog.com and streaming GEO Agent",
+  "score": 4.75,
+  "type": "image/gif",
+  "bytes": 182225,
+  "file": "Albert-Weasker__niubigeo.gif",
+  "still": "Albert-Weasker__niubigeo.jpg"
+ },
  "AlexjComeau/marmalade": {
   "repo": "AlexjComeau/marmalade",
   "url": "https://raw.githubusercontent.com/AlexjComeau/marmalade/HEAD/docs/demo.gif",
@@ -69,6 +79,16 @@
   "file": "Canonry__agent-readiness.jpg",
   "still": "Canonry__agent-readiness.jpg"
  },
+ "Gingiris-1031/gingiris-skills": {
+  "repo": "Gingiris-1031/gingiris-skills",
+  "url": "https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/HEAD/docs/assets/gingiris-skills-en.png",
+  "alt": "Gingiris Skills — Make your next move.",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 50099,
+  "file": "Gingiris-1031__gingiris-skills.jpg",
+  "still": "Gingiris-1031__gingiris-skills.jpg"
+ },
  "GroMarketing/keyword-planner-mcp": {
   "repo": "GroMarketing/keyword-planner-mcp",
   "url": "https://raw.githubusercontent.com/GroMarketing/keyword-planner-mcp/main/.github/social-preview.png",
@@ -88,6 +108,16 @@
   "bytes": 1658885,
   "file": "LevapVeeskela__lv24-seo-optimizer.jpg",
   "still": "LevapVeeskela__lv24-seo-optimizer.jpg"
+ },
+ "LuCheremisina/marketing-skills": {
+  "repo": "LuCheremisina/marketing-skills",
+  "url": "https://raw.githubusercontent.com/LuCheremisina/marketing-skills/HEAD/assets/social-preview.png",
+  "alt": "Marketing Skills — research, analytics, SEO/GEO and content",
+  "score": 2.0,
+  "type": "image/png",
+  "bytes": 743389,
+  "file": "LuCheremisina__marketing-skills.jpg",
+  "still": "LuCheremisina__marketing-skills.jpg"
  },
  "Mellowing-Potato/yanji-geo-saas": {
   "repo": "Mellowing-Potato/yanji-geo-saas",
@@ -169,6 +199,16 @@
   "file": "abhijeeth12__igotchu.jpg",
   "still": "abhijeeth12__igotchu.jpg"
  },
+ "alexsorokoletov/seo-quality-rater": {
+  "repo": "alexsorokoletov/seo-quality-rater",
+  "url": "https://raw.githubusercontent.com/alexsorokoletov/seo-quality-rater/HEAD/docs/media/verdict.png",
+  "alt": "A fake espresso machine review with four marked problems, and the verdict: stop,",
+  "score": -0.15,
+  "type": "image/png",
+  "bytes": 252977,
+  "file": "alexsorokoletov__seo-quality-rater.jpg",
+  "still": "alexsorokoletov__seo-quality-rater.jpg"
+ },
  "avalonreset/legends-dataforseo": {
   "repo": "avalonreset/legends-dataforseo",
   "url": "https://raw.githubusercontent.com/avalonreset/legends-dataforseo/HEAD/assets/banner.webp",
@@ -199,6 +239,16 @@
   "file": "berkantshn__marketingskills-tr.jpg",
   "still": "berkantshn__marketingskills-tr.jpg"
  },
+ "cheng-sir-0038/seo-diagnosis-agent": {
+  "repo": "cheng-sir-0038/seo-diagnosis-agent",
+  "url": "https://raw.githubusercontent.com/cheng-sir-0038/seo-diagnosis-agent/HEAD/docs/screenshots/24-healthcare-seo-handoff.png",
+  "alt": "完整提问、医药与 SEO 专员的交接顺序、核对结论和来源",
+  "score": -0.05,
+  "type": "image/png",
+  "bytes": 226923,
+  "file": "cheng-sir-0038__seo-diagnosis-agent.jpg",
+  "still": "cheng-sir-0038__seo-diagnosis-agent.jpg"
+ },
  "cihantopac/searvex": {
   "repo": "cihantopac/searvex",
   "url": "https://raw.githubusercontent.com/cihantopac/searvex/main/docs/assets/issues-light.webp",
@@ -208,6 +258,16 @@
   "bytes": 108202,
   "file": "cihantopac__searvex.jpg",
   "still": "cihantopac__searvex.jpg"
+ },
+ "cooleryu/opengeo": {
+  "repo": "cooleryu/opengeo",
+  "url": "https://raw.githubusercontent.com/cooleryu/opengeo/HEAD/docs/images/question-answer-en.png",
+  "alt": "OpenGEO prompt detail showing the buyer question, real ChatGPT and Google AI ans",
+  "score": -0.3,
+  "type": "image/png",
+  "bytes": 196391,
+  "file": "cooleryu__opengeo.jpg",
+  "still": "cooleryu__opengeo.jpg"
  },
  "devkindhq/github-seo-skill": {
   "repo": "devkindhq/github-seo-skill",
@@ -309,6 +369,16 @@
   "file": "meka-im__google-trends-for-agent.jpg",
   "still": "meka-im__google-trends-for-agent.jpg"
  },
+ "micaelgomestavares/aeo-geo-bestpractices": {
+  "repo": "micaelgomestavares/aeo-geo-bestpractices",
+  "url": "https://raw.githubusercontent.com/micaelgomestavares/aeo-geo-bestpractices/HEAD/assets/banner.png",
+  "alt": "aeo-geo-bestpractices — SEO · AEO · GEO · Lighthouse 100",
+  "score": -2.6,
+  "type": "image/png",
+  "bytes": 712264,
+  "file": "micaelgomestavares__aeo-geo-bestpractices.jpg",
+  "still": "micaelgomestavares__aeo-geo-bestpractices.jpg"
+ },
  "omerbatutandogan/seekwide": {
   "repo": "omerbatutandogan/seekwide",
   "url": "https://raw.githubusercontent.com/omerbatutandogan/seekwide/HEAD/docs/images/report-overview.png",
@@ -349,6 +419,16 @@
   "file": "shaul1991__search-visibility.jpg",
   "still": "shaul1991__search-visibility.jpg"
  },
+ "soyenriquerocha/claude-seo-ai": {
+  "repo": "soyenriquerocha/claude-seo-ai",
+  "url": "https://raw.githubusercontent.com/soyenriquerocha/claude-seo-ai/main/assets/ai-citations.png",
+  "alt": "The Claude mascot beside a webpage being cited by pixel AI chat bubbles and robo",
+  "score": -0.4,
+  "type": "image/png",
+  "bytes": 681117,
+  "file": "soyenriquerocha__claude-seo-ai.jpg",
+  "still": "soyenriquerocha__claude-seo-ai.jpg"
+ },
  "tipsai/product-seo": {
   "repo": "tipsai/product-seo",
   "url": "https://raw.githubusercontent.com/tipsai/product-seo/HEAD/docs/banner.png",
@@ -358,6 +438,16 @@
   "bytes": 374000,
   "file": "tipsai__product-seo.jpg",
   "still": "tipsai__product-seo.jpg"
+ },
+ "tymoshenko-dmytro/claude-marketing-skills": {
+  "repo": "tymoshenko-dmytro/claude-marketing-skills",
+  "url": "https://raw.githubusercontent.com/tymoshenko-dmytro/claude-marketing-skills/HEAD/docs/images/cover.png",
+  "alt": "Claude Marketing Skills: agents with job titles, each a Claude Code skill",
+  "score": -2.65,
+  "type": "image/png",
+  "bytes": 1089623,
+  "file": "tymoshenko-dmytro__claude-marketing-skills.jpg",
+  "still": "tymoshenko-dmytro__claude-marketing-skills.jpg"
  },
  "vamsireddy4/search-os": {
   "repo": "vamsireddy4/search-os",
