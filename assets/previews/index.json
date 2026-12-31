@@ -169,6 +169,36 @@
   "file": "Ryze-AI-Adgent__ads-seo-cursor-plugin.gif",
   "still": "Ryze-AI-Adgent__ads-seo-cursor-plugin.jpg"
  },
+ "Ryze-AI-Adgent/ahrefs-claude-skills": {
+  "repo": "Ryze-AI-Adgent/ahrefs-claude-skills",
+  "url": "https://raw.githubusercontent.com/Ryze-AI-Adgent/ahrefs-claude-skills/HEAD/assets/features/skill-and-ryze.gif",
+  "alt": "Ryze AI - Ahrefs export analysis skills for Claude workflow comparison",
+  "score": 0.3,
+  "type": "image/gif",
+  "bytes": 156703,
+  "file": "Ryze-AI-Adgent__ahrefs-claude-skills.gif",
+  "still": "Ryze-AI-Adgent__ahrefs-claude-skills.jpg"
+ },
+ "Ryze-AI-Adgent/seo-skills": {
+  "repo": "Ryze-AI-Adgent/seo-skills",
+  "url": "https://raw.githubusercontent.com/Ryze-AI-Adgent/seo-skills/HEAD/assets/features/skill-and-ryze.gif",
+  "alt": "Ryze AI - SEO Claude Skills for Google Search Console workflow comparison",
+  "score": 0.3,
+  "type": "image/gif",
+  "bytes": 146558,
+  "file": "Ryze-AI-Adgent__seo-skills.gif",
+  "still": "Ryze-AI-Adgent__seo-skills.jpg"
+ },
+ "Ryze-AI-Adgent/technical-seo-claude-skills": {
+  "repo": "Ryze-AI-Adgent/technical-seo-claude-skills",
+  "url": "https://raw.githubusercontent.com/Ryze-AI-Adgent/technical-seo-claude-skills/HEAD/assets/features/skill-and-ryze.gif",
+  "alt": "Ryze AI - Technical SEO Claude skills workflow comparison",
+  "score": 0.3,
+  "type": "image/gif",
+  "bytes": 154996,
+  "file": "Ryze-AI-Adgent__technical-seo-claude-skills.gif",
+  "still": "Ryze-AI-Adgent__technical-seo-claude-skills.jpg"
+ },
  "XuHo-IT/Content-Agent-Kit": {
   "repo": "XuHo-IT/Content-Agent-Kit",
   "url": "https://raw.githubusercontent.com/XuHo-IT/Content-Agent-Kit/HEAD/examples/gallery/gallery-opus.jpg",
