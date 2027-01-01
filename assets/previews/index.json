@@ -59,6 +59,16 @@
   "file": "Anas660__claude-seo-desk.jpg",
   "still": "Anas660__claude-seo-desk.jpg"
  },
+ "ArgiSam/webSavior": {
+  "repo": "ArgiSam/webSavior",
+  "url": "https://raw.githubusercontent.com/ArgiSam/webSavior/HEAD/assets/header.png",
+  "alt": "webSavior masked guardian and 38 core website checks",
+  "score": 0.0,
+  "type": "image/png",
+  "bytes": 36160,
+  "file": "ArgiSam__webSavior.jpg",
+  "still": "ArgiSam__webSavior.jpg"
+ },
  "BeatAPI/BeatCMO": {
   "repo": "BeatAPI/BeatCMO",
   "url": "https://raw.githubusercontent.com/BeatAPI/BeatCMO/HEAD/assets/beatcmo-social-preview.png",
